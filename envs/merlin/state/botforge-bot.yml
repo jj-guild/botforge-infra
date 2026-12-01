@@ -1,20 +1,20 @@
 # Desired state of botforge-bot on the merlin environment (ADR-0018).
 # Written by the deploy pipelines only (kingdoms-deployer GitHub App);
 # a push to this branch deploys this exact image.
-image: ghcr.io/jj-guild/botforge-services:pr-405-20261201123507-b166f1b
-version_label: pr-405-20261201123507-b166f1b
-deploy_url: https://github.com/jj-guild/botforge-services/pull/405#issuecomment-7311344081
+image: ghcr.io/jj-guild/botforge-services:pr-405-20261201131435-4a8b042
+version_label: pr-405-20261201131435-4a8b042
+deploy_url: https://github.com/jj-guild/botforge-services/pull/405#issuecomment-7312307457
 deploy_kind: pr
 deploy_ref: 405
-deploy_tree_url: https://github.com/jj-guild/botforge-services/tree/b166f1bc44437438c241be59d011dba75985f148
-deploy_ts: 1796128558
-deploy_commit_ts: 1796128217
-deploy_commit: b166f1bc44437438c241be59d011dba75985f148
-deploy_ci_run_id: 46647510254
-deploy_ci_run_number: 2512
-deploy_ci_run_ts: 1796128480
+deploy_tree_url: https://github.com/jj-guild/botforge-services/tree/4a8b042ae94ee56baf031cc83be65b05351c18cf
+deploy_ts: 1796130928
+deploy_commit_ts: 1796130547
+deploy_commit: 4a8b042ae94ee56baf031cc83be65b05351c18cf
+deploy_ci_run_id: 46654172745
+deploy_ci_run_number: 2514
+deploy_ci_run_ts: 1796130843
 deployed_by: merlin-pinpin (/deploy)
-deployed_at: "2026-12-01T12:35:58Z"
+deployed_at: "2026-12-01T13:15:28Z"
 source: 
 deploy_branch: vibe/providers-stats
 deploy_pr_title: feat(providers): the stats layer — libre:match & aoe2lobby, the source of truth for match history and elo
