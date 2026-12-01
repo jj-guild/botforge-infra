@@ -7,14 +7,14 @@ deploy_url: https://github.com/jj-guild/botforge-services/pull/405#issuecomment-
 deploy_kind: pr
 deploy_ref: 405
 deploy_tree_url: https://github.com/jj-guild/botforge-services/tree/2f9f648531d24a25825f65179728b54e39698a0c
-deploy_ts: 1796138998
+deploy_ts: 1796140618
 deploy_commit_ts: 1796138636
 deploy_commit: 2f9f648531d24a25825f65179728b54e39698a0c
-deploy_ci_run_id: 46679471096
-deploy_ci_run_number: 2517
-deploy_ci_run_ts: 1796138904
-deployed_by: merlin-pinpin (/deploy)
-deployed_at: "2026-12-01T15:29:58Z"
-source: 
+deploy_ci_run_id: 
+deploy_ci_run_number: 
+deploy_ci_run_ts: 
+deployed_by: config-change-deploy (run 46685121067)
+deployed_at: "2026-12-01T15:56:58Z"
+source: merlin-config change on main (commit 162fde6) — image unchanged
 deploy_branch: vibe/providers-stats
 deploy_pr_title: feat(providers): the stats layer — libre:match & aoe2lobby, the source of truth for match history and elo
