@@ -242,7 +242,9 @@ jobs:
           SEED_CONFIRM: ${{ inputs.seed_confirm }}
           SEED_GUILD: ${{ inputs.seed_guild_id }}
           ENVIRONMENT: ${{ inputs.environment }}
-          ENV_GUILD_ID: ${{ vars.TEST_GUILD_ID }}
+          # the env's test guild: the variable is TEST_GUILD_IDS
+          # (plural), with the singular fallback for old envs
+          ENV_GUILD_ID: ${{ vars.TEST_GUILD_IDS || vars.TEST_GUILD_ID }}
         run: |
           expected="SEED ${ENVIRONMENT}"
           if [[ "$SEED_CONFIRM" != "$expected" ]]; then
