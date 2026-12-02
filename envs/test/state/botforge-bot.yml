@@ -1,20 +1,20 @@
 # Desired state of botforge-bot on the test environment (ADR-0018).
 # Written by the deploy pipelines only (kingdoms-deployer GitHub App);
 # a push to this branch deploys this exact image.
-image: ghcr.io/jj-guild/botforge-services:pr-428-20261202022855-c29a21a
-version_label: pr-428-20261202022855-c29a21a
-deploy_url: https://github.com/jj-guild/botforge-services/pull/428#issuecomment-7332871021
+image: ghcr.io/jj-guild/botforge-services:pr-428-20261202030359-ab8fad3
+version_label: pr-428-20261202030359-ab8fad3
+deploy_url: https://github.com/jj-guild/botforge-services/pull/428#issuecomment-7333486815
 deploy_kind: pr
 deploy_ref: 428
-deploy_tree_url: https://github.com/jj-guild/botforge-services/tree/c29a21a8fde4da446cd0eb816500ddc55b69960e
-deploy_ts: 1796178588
-deploy_commit_ts: 1796178200
-deploy_commit: c29a21a8fde4da446cd0eb816500ddc55b69960e
-deploy_ci_run_id: 46795308799
-deploy_ci_run_number: 2530
-deploy_ci_run_ts: 1796178511
+deploy_tree_url: https://github.com/jj-guild/botforge-services/tree/ab8fad3102eec15e8084054b3423dfab5f7d3a91
+deploy_ts: 1796180690
+deploy_commit_ts: 1796180595
+deploy_commit: ab8fad3102eec15e8084054b3423dfab5f7d3a91
+deploy_ci_run_id: 46799713419
+deploy_ci_run_number: 2533
+deploy_ci_run_ts: 1796180610
 deployed_by: Drasahaoe (/deploy)
-deployed_at: "2026-12-02T02:29:48Z"
+deployed_at: "2026-12-02T03:04:50Z"
 source: 
 deploy_branch: vibe/mod-kingdom-rework
 deploy_pr_title: feat(kingdom): finish the reference-branch migration — mod console debug ops + realms/market pins, settings salon renamed to console
