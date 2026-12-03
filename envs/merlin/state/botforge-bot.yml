@@ -1,20 +1,20 @@
 # Desired state of botforge-bot on the merlin environment (ADR-0018).
 # Written by the deploy pipelines only (kingdoms-deployer GitHub App);
 # a push to this branch deploys this exact image.
-image: ghcr.io/jj-guild/botforge-services:pr-477-20261203155452-b74139f
-version_label: pr-477-20261203155452-b74139f
-deploy_url: https://github.com/jj-guild/botforge-services/pull/477#issuecomment-7383933828
+image: ghcr.io/jj-guild/botforge-services:pr-477-20261203161645-44da8ec
+version_label: pr-477-20261203161645-44da8ec
+deploy_url: https://github.com/jj-guild/botforge-services/pull/477#issuecomment-7384558876
 deploy_kind: pr
 deploy_ref: 477
-deploy_tree_url: https://github.com/jj-guild/botforge-services/tree/b74139fd453fe84e7d16ea09ff507b4fd64c296d
-deploy_ts: 1796313350
-deploy_commit_ts: 1796312609
-deploy_commit: b74139fd453fe84e7d16ea09ff507b4fd64c296d
-deploy_ci_run_id: 47144173321
-deploy_ci_run_number: 2642
-deploy_ci_run_ts: 1796313261
+deploy_tree_url: https://github.com/jj-guild/botforge-services/tree/44da8ec35410e035f97b91cc89968a0d0c897e9f
+deploy_ts: 1796314666
+deploy_commit_ts: 1796314205
+deploy_commit: 44da8ec35410e035f97b91cc89968a0d0c897e9f
+deploy_ci_run_id: 47148570568
+deploy_ci_run_number: 2643
+deploy_ci_run_ts: 1796314575
 deployed_by: merlin-pinpin (/deploy)
-deployed_at: "2026-12-03T15:55:50Z"
+deployed_at: "2026-12-03T16:17:46Z"
 source: 
 deploy_branch: vibe/dm-account-notice-6aee01
 deploy_pr_title: fix(profile): no raw-key DM on account bind/unlink, long game label in notices
