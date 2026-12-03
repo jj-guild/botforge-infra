@@ -47,6 +47,16 @@ on:
         required: false
         type: string
         default: ""
+      lang:
+        description: "install/ensure-tree only: force the provisioning language (e.g. fr); default: the server's own"
+        required: false
+        type: string
+        default: ""
+      categories:
+        description: "install only: the desired platform scopes (comma-separated, e.g. games/aoe2,bot) — the run converges to them"
+        required: false
+        type: string
+        default: ""
 
 permissions:
   contents: read
@@ -71,6 +81,8 @@ jobs:
           INPUT_ACTION: ${{ inputs.action }}
           INPUT_GUILD: ${{ inputs.guild }}
           INPUT_CONFIRM: ${{ inputs.confirm }}
+          INPUT_LANG: ${{ inputs.lang }}
+          INPUT_CATEGORIES: ${{ inputs.categories }}
         run: |
           [[ "${INPUT_ENV}" =~ ^[a-z0-9-]+$ ]] || { echo "::error::invalid environment name"; exit 1; }
           case "${INPUT_ACTION}" in
@@ -89,6 +101,14 @@ jobs:
             echo "::error::guild must be a numeric id or 'all'"
             exit 1
           fi
+          if [[ -n "${INPUT_LANG}" ]] && ! [[ "${INPUT_LANG}" =~ ^[a-z]{2,5}$ ]]; then
+            echo "::error::lang wants a language code (e.g. fr), not '${INPUT_LANG}'"
+            exit 1
+          fi
+          if [[ -n "${INPUT_CATEGORIES}" ]] && ! [[ "${INPUT_CATEGORIES}" =~ ^[A-Za-z0-9_/,-]+$ ]]; then
+            echo "::error::categories wants comma-separated scope ids (e.g. games/aoe2,bot)"
+            exit 1
+          fi
           {
             echo "name=${INPUT_ENV}"
             echo "action=${INPUT_ACTION}"
@@ -105,6 +125,8 @@ jobs:
           GUILD: ${{ steps.env.outputs.guild }}
           MODS: ${{ inputs.mods }}
           GAMES: ${{ inputs.games }}
+          LANG: ${{ inputs.lang }}
+          CATEGORIES: ${{ inputs.categories }}
           # compose interpolation requires the token (it has no default);
           # exec only talks to the already-running container.
           DISCORD_TOKEN: ${{ secrets.DISCORD_TOKEN }}
@@ -114,8 +136,14 @@ jobs:
           pinned="$(grep -E '^image:' "$state" | head -1 | cut -d' ' -f2-)"
           [[ -n "$pinned" ]] || { echo "ERROR: $state has no pinned image" >&2; exit 1; }
           export BOTFORGE_IMAGE="$pinned"
-          timeout 300 docker compose exec -T botforge-bot python -m botforge.cli.console_ops \
-            "${ACTION}" --guild "${GUILD}" --mods "${MODS}" --games "${GAMES}"
+          CLI_ARGS=("${ACTION}" --guild "${GUILD}" --mods "${MODS}" --games "${GAMES}")
+          if [[ -n "${LANG}" ]]; then
+            CLI_ARGS+=(--lang "${LANG}")
+          fi
+          if [[ -n "${CATEGORIES}" ]]; then
+            CLI_ARGS+=(--categories "${CATEGORIES}")
+          fi
+          timeout 300 docker compose exec -T botforge-bot python -m botforge.cli.console_ops "${CLI_ARGS[@]}"
       - name: Console report
         if: always()
         run: |
