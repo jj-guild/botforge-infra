@@ -1,20 +1,20 @@
 # Desired state of botforge-bot on the aramatu environment (ADR-0018).
 # Written by the deploy pipelines only (kingdoms-deployer GitHub App);
 # a push to this branch deploys this exact image.
-image: ghcr.io/jj-guild/botforge-services:pr-440-20261203094424-dcd9f3c
-version_label: pr-440-20261203094424-dcd9f3c
-deploy_url: https://github.com/jj-guild/botforge-services/pull/440#issuecomment-7374143410
+image: ghcr.io/jj-guild/botforge-services:pr-440-20261203135342-2df673d
+version_label: pr-440-20261203135342-2df673d
+deploy_url: https://github.com/jj-guild/botforge-services/pull/440#issuecomment-7380547329
 deploy_kind: pr
 deploy_ref: 440
-deploy_tree_url: https://github.com/jj-guild/botforge-services/tree/dcd9f3c3f27a994960c1500bda2c58d8ce582c2a
-deploy_ts: 1796291110
-deploy_commit_ts: 1795536915
-deploy_commit: dcd9f3c3f27a994960c1500bda2c58d8ce582c2a
-deploy_ci_run_id: 47078933026
-deploy_ci_run_number: 2576
-deploy_ci_run_ts: 1796291037
+deploy_tree_url: https://github.com/jj-guild/botforge-services/tree/2df673d16748eb7654c0dad6afc55bd22cab1249
+deploy_ts: 1796306068
+deploy_commit_ts: 1796305605
+deploy_commit: 2df673d16748eb7654c0dad6afc55bd22cab1249
+deploy_ci_run_id: 47120450159
+deploy_ci_run_number: 2632
+deploy_ci_run_ts: 1796305990
 deployed_by: Ozymendias (/deploy)
-deployed_at: "2026-12-03T09:45:10Z"
+deployed_at: "2026-12-03T13:54:28Z"
 source: 
 deploy_branch: vibe/pong-slice-v1
 deploy_pr_title: feat(pong): minimal vertical slice — domain, grpc service, cog, locales, tests, enabled
