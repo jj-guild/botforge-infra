@@ -42,7 +42,7 @@ services:
       # fail-closes without it. Test envs only: prod never declares one.
       CICD_GUILD_ID: ${TEST_GUILD_ID:-}
       # The dev console's allowlist (same GitHub environment variable as
-      # CICD_GUILD_ID — the console is test-env-only and fails closed when
+      # CICC_GUILD_ID — the console is test-env-only and fails closed when
       # unset: an env that forgets it gets no console, never an open one).
       BOTFORGE_TEST_GUILD_IDS: ${TEST_GUILD_ID:-}
       BOTFORGE_DEPLOY_URL: ${BOTFORGE_DEPLOY_URL:-}
@@ -69,7 +69,7 @@ services:
       MONGO_URI: mongodb://botforge-mongo:27017
       REDIS_URI: redis://botforge-redis:6379
       MONGO_DB: ${MONGO_DB:-botforge}
-      LOG_LEVEL: ${LOG_LEVEL:-DEBUG}
+      LOG_LEVEL: ${LOG_LEVEL:-INFO}
       # ADR-0020 process split: the bot talks to svc-core over gRPC.
       CORE_URI: ${CORE_URI:-botforge-core:50051}
       # Provider stats (live dashboard enrichment): the bot reads the
