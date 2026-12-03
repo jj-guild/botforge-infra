@@ -1,20 +1,20 @@
 # Desired state of botforge-bot on the merlin environment (ADR-0018).
 # Written by the deploy pipelines only (kingdoms-deployer GitHub App);
 # a push to this branch deploys this exact image.
-image: ghcr.io/jj-guild/botforge-services:pr-468-20261203115855-35b1be7
-version_label: pr-468-20261203115855-35b1be7
-deploy_url: https://github.com/jj-guild/botforge-services/pull/468#issuecomment-7377432218
+image: ghcr.io/jj-guild/botforge-services:pr-468-20261203120502-c001a0b
+version_label: pr-468-20261203120502-c001a0b
+deploy_url: https://github.com/jj-guild/botforge-services/pull/468#issuecomment-7377584160
 deploy_kind: pr
 deploy_ref: 468
-deploy_tree_url: https://github.com/jj-guild/botforge-services/tree/35b1be767c98076c0e4a08e91039697cb5c496a0
-deploy_ts: 1796299187
-deploy_commit_ts: 1796298606
-deploy_commit: 35b1be767c98076c0e4a08e91039697cb5c496a0
-deploy_ci_run_id: 47100923868
-deploy_ci_run_number: 2603
-deploy_ci_run_ts: 1796299063
+deploy_tree_url: https://github.com/jj-guild/botforge-services/tree/c001a0b2e15da5186329f504f13bb1049f3f6666
+deploy_ts: 1796299561
+deploy_commit_ts: 1796299447
+deploy_commit: c001a0b2e15da5186329f504f13bb1049f3f6666
+deploy_ci_run_id: 47102026015
+deploy_ci_run_number: 2604
+deploy_ci_run_ts: 1796299471
 deployed_by: merlin-pinpin (/deploy)
-deployed_at: "2026-12-03T11:59:47Z"
+deployed_at: "2026-12-03T12:06:01Z"
 source: 
 deploy_branch: vibe/ops-console
 deploy_pr_title: feat(console-ops): the repaired headless runner - ensure-tree, the shared provisioning machinery, one regression test per merlin bug (#424)
