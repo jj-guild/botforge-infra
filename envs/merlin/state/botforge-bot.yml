@@ -1,20 +1,20 @@
 # Desired state of botforge-bot on the merlin environment (ADR-0018).
 # Written by the deploy pipelines only (kingdoms-deployer GitHub App);
 # a push to this branch deploys this exact image.
-image: ghcr.io/jj-guild/botforge-services:pr-478-20261203145017-7efbf8c
-version_label: pr-478-20261203145017-7efbf8c
-deploy_url: https://github.com/jj-guild/botforge-services/pull/478#issuecomment-7382104945
+image: ghcr.io/jj-guild/botforge-services:pr-479-20261203153412-17a59d6
+version_label: pr-479-20261203153412-17a59d6
+deploy_url: https://github.com/jj-guild/botforge-services/pull/479#issuecomment-7383357501
 deploy_kind: pr
-deploy_ref: 478
-deploy_tree_url: https://github.com/jj-guild/botforge-services/tree/7efbf8cba161c7cd206e92fae67058a4713104a9
-deploy_ts: 1796309469
-deploy_commit_ts: 1796308779
-deploy_commit: 7efbf8cba161c7cd206e92fae67058a4713104a9
-deploy_ci_run_id: 47131186765
-deploy_ci_run_number: 2638
-deploy_ci_run_ts: 1796309382
+deploy_ref: 479
+deploy_tree_url: https://github.com/jj-guild/botforge-services/tree/17a59d6c3eec4354009e14b3d259a1de79ec8d92
+deploy_ts: 1796312101
+deploy_commit_ts: 1796311750
+deploy_commit: 17a59d6c3eec4354009e14b3d259a1de79ec8d92
+deploy_ci_run_id: 47140026057
+deploy_ci_run_number: 2641
+deploy_ci_run_ts: 1796312023
 deployed_by: merlin-pinpin (/deploy)
-deployed_at: "2026-12-03T14:51:09Z"
+deployed_at: "2026-12-03T15:35:01Z"
 source: 
-deploy_branch: vibe/post405-lot3-stats-cache-e554f6
-deploy_pr_title: fix(game): the profile panel's stats ride the caches - one bare GetPersonalStat call, provider raw TTL, game-service Redis cache
+deploy_branch: vibe/retire-getleaderboard2-e554f6
+deploy_pr_title: fix(librematch): retire the getLeaderBoard2 probe - the boards' ranked totals ride the stat reply's ranktotal
