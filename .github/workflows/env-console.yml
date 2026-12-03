@@ -86,7 +86,7 @@ jobs:
         run: |
           [[ "${INPUT_ENV}" =~ ^[a-z0-9-]+$ ]] || { echo "::error::invalid environment name"; exit 1; }
           case "${INPUT_ACTION}" in
-            clean-managed|nuke|reset-data|install|ensure-tree) ;;
+            clean-managed|nuke|reset-data|install|ensure-tree|discord-init) ;;
             *) echo "::error::unknown console action '${INPUT_ACTION}'"; exit 1 ;;
           esac
           if [[ "${INPUT_ENV}" == prod ]]; then
@@ -95,6 +95,10 @@ jobs:
           fi
           if [[ "${INPUT_ACTION}" == nuke && "${INPUT_CONFIRM}" != NUKE ]]; then
             echo "::error::nuke requires the explicit confirm=NUKE (the triple-click)"
+            exit 1
+          fi
+          if [[ "${INPUT_ACTION}" == discord-init && "${INPUT_CONFIRM}" != REINIT ]]; then
+            echo "::error::discord-init requires the explicit confirm=REINIT (the whole-server reinit)"
             exit 1
           fi
           if [[ "${INPUT_GUILD}" != all && ! "${INPUT_GUILD}" =~ ^[0-9]+$ ]]; then
@@ -125,6 +129,7 @@ jobs:
           GUILD: ${{ steps.env.outputs.guild }}
           MODS: ${{ inputs.mods }}
           GAMES: ${{ inputs.games }}
+          CONFIRM: ${{ inputs.confirm }}
           LANG: ${{ inputs.lang }}
           CATEGORIES: ${{ inputs.categories }}
           # compose interpolation requires the token (it has no default);
@@ -137,6 +142,9 @@ jobs:
           [[ -n "$pinned" ]] || { echo "ERROR: $state has no pinned image" >&2; exit 1; }
           export BOTFORGE_IMAGE="$pinned"
           CLI_ARGS=("${ACTION}" --guild "${GUILD}" --mods "${MODS}" --games "${GAMES}")
+          if [[ -n "${CONFIRM}" ]]; then
+            CLI_ARGS+=(--confirm "${CONFIRM}")
+          fi
           if [[ -n "${LANG}" ]]; then
             CLI_ARGS+=(--lang "${LANG}")
           fi
