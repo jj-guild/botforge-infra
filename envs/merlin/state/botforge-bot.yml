@@ -1,20 +1,20 @@
 # Desired state of botforge-bot on the merlin environment (ADR-0018).
 # Written by the deploy pipelines only (kingdoms-deployer GitHub App);
 # a push to this branch deploys this exact image.
-image: ghcr.io/jj-guild/botforge-services:branch-main-20261204011723-ae76ef4
-version_label: branch-main-20261204011723-ae76ef4
+image: ghcr.io/jj-guild/botforge-services:branch-main-20261204013728-99f71c8
+version_label: branch-main-20261204013728-99f71c8
 deploy_url: https://github.com/jj-guild/botforge-services/pull/477#issuecomment-7385814952
 deploy_kind: pr
 deploy_ref: 477
-deploy_tree_url: https://github.com/jj-guild/botforge-services/tree/ae76ef41
+deploy_tree_url: https://github.com/jj-guild/botforge-services/tree/99f71c8f
 deploy_ts: 1796317325
 deploy_commit_ts: 1796316815
-deploy_commit: ae76ef41
+deploy_commit: 99f71c8f
 deploy_ci_run_id: 47157374305
 deploy_ci_run_number: 2645
 deploy_ci_run_ts: 1796317235
 deployed_by: merlin-pinpin (/deploy)
-deployed_at: "2026-12-04T01:19:21Z"
+deployed_at: "2026-12-04T01:44:12Z"
 source: 
 deploy_branch: vibe/dm-account-notice-6aee01
 deploy_pr_title: fix(profile): no raw-key DM on account bind/unlink, long game label in notices
