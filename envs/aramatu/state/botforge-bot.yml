@@ -1,20 +1,20 @@
 # Desired state of botforge-bot on the aramatu environment (ADR-0018).
 # Written by the deploy pipelines only (kingdoms-deployer GitHub App);
 # a push to this branch deploys this exact image.
-image: ghcr.io/jj-guild/botforge-services:pr-440-20261203135342-2df673d
-version_label: pr-440-20261203135342-2df673d
-deploy_url: https://github.com/jj-guild/botforge-services/pull/440#issuecomment-7380547329
+image: ghcr.io/jj-guild/botforge-services:pr-440-20261204170809-2df673d
+version_label: pr-440-20261204170809-2df673d
+deploy_url: https://github.com/jj-guild/botforge-services/pull/440#issuecomment-7418471470
 deploy_kind: pr
 deploy_ref: 440
 deploy_tree_url: https://github.com/jj-guild/botforge-services/tree/2df673d16748eb7654c0dad6afc55bd22cab1249
-deploy_ts: 1796306068
+deploy_ts: 1796404140
 deploy_commit_ts: 1796305605
 deploy_commit: 2df673d16748eb7654c0dad6afc55bd22cab1249
-deploy_ci_run_id: 47120450159
-deploy_ci_run_number: 2632
-deploy_ci_run_ts: 1796305990
+deploy_ci_run_id: 47383587742
+deploy_ci_run_number: 2697
+deploy_ci_run_ts: 1796404061
 deployed_by: Ozymendias (/deploy)
-deployed_at: "2026-12-03T13:54:28Z"
+deployed_at: "2026-12-04T17:09:00Z"
 source: 
 deploy_branch: vibe/pong-slice-v1
 deploy_pr_title: feat(pong): minimal vertical slice — domain, grpc service, cog, locales, tests, enabled
