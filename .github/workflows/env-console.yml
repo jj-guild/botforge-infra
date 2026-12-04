@@ -70,7 +70,10 @@ jobs:
     name: ${{ inputs.action }} (${{ inputs.environment }})
     # Defense in depth: the CLI carries its own ready timeout, and the job
     # still can never wedge the env runner for the default 360 minutes.
-    timeout-minutes: 10
+    # discord-init seeds the mirror forums (one thread per entity) —
+    # Discord rate-limits thread creation hard (429, ~4 min retries),
+    # so the seed pass needs the room.
+    timeout-minutes: 30
     runs-on: ${{ fromJSON(format('["self-hosted", "botforge", "env-{0}"]', inputs.environment)) }}
     environment: ${{ inputs.environment }}
     steps:
@@ -151,7 +154,7 @@ jobs:
           if [[ -n "${CATEGORIES}" ]]; then
             CLI_ARGS+=(--categories "${CATEGORIES}")
           fi
-          timeout 300 docker compose exec -T botforge-bot python -m botforge.cli.console_ops "${CLI_ARGS[@]}"
+          timeout 1500 docker compose exec -T botforge-bot python -m botforge.cli.console_ops "${CLI_ARGS[@]}"
       - name: Console report
         if: always()
         run: |
