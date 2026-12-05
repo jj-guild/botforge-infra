@@ -1,20 +1,20 @@
 # Desired state of botforge-bot on the merlin environment (ADR-0018).
 # Written by the deploy pipelines only (kingdoms-deployer GitHub App);
 # a push to this branch deploys this exact image.
-image: ghcr.io/jj-guild/botforge-services:pr-497-20261205111231-db6d507
-version_label: pr-497-20261205111231-db6d507
-deploy_url: https://github.com/jj-guild/botforge-services/pull/497#issuecomment-7437007322
+image: ghcr.io/jj-guild/botforge-services:pr-497-20261205111816-ba67593
+version_label: pr-497-20261205111816-ba67593
+deploy_url: https://github.com/jj-guild/botforge-services/pull/497#issuecomment-7437076294
 deploy_kind: pr
 deploy_ref: 497
-deploy_tree_url: https://github.com/jj-guild/botforge-services/tree/db6d507b89cd9f65b80baeeb84fff55d7cab1174
-deploy_ts: 1796469198
-deploy_commit_ts: 1796469107
-deploy_commit: db6d507b89cd9f65b80baeeb84fff55d7cab1174
-deploy_ci_run_id: 47513231000
-deploy_ci_run_number: 2712
-deploy_ci_run_ts: 1796469119
+deploy_tree_url: https://github.com/jj-guild/botforge-services/tree/ba67593327d7b54b047ab0ecf9e9075dfc996d1b
+deploy_ts: 1796469606
+deploy_commit_ts: 1796469459
+deploy_commit: ba67593327d7b54b047ab0ecf9e9075dfc996d1b
+deploy_ci_run_id: 47513727300
+deploy_ci_run_number: 2713
+deploy_ci_run_ts: 1796469467
 deployed_by: merlin-pinpin (/deploy)
-deployed_at: "2026-12-05T11:13:18Z"
+deployed_at: "2026-12-05T11:20:06Z"
 source: 
 deploy_branch: vibe/mod-kingdom-v3
 deploy_pr_title: feat(kingdom): the v3 port - Drasah's rework rebuilt on main's centralized seams, isofunctional (#368)
