@@ -1,20 +1,20 @@
 # Desired state of botforge-bot on the drasah environment (ADR-0018).
 # Written by the deploy pipelines only (kingdoms-deployer GitHub App);
 # a push to this branch deploys this exact image.
-image: ghcr.io/jj-guild/botforge-services:pr-403-20261119192748-8088f56
-version_label: pr-403-20261119192748-8088f56
-deploy_url: https://github.com/jj-guild/botforge-services/pull/403#issuecomment-7019855892
+image: ghcr.io/jj-guild/botforge-services:pr-497-20261208144835-6dc3b57
+version_label: pr-497-20261208144835-6dc3b57
+deploy_url: https://github.com/jj-guild/botforge-services/pull/497#issuecomment-7520649387
 deploy_kind: pr
-deploy_ref: 403
-deploy_tree_url: https://github.com/jj-guild/botforge-services/tree/8088f56c10d3d9cdd552cbc21e4811a549351054
-deploy_ts: 1795476341
-deploy_commit_ts: 1795111587
-deploy_commit: 8088f56c10d3d9cdd552cbc21e4811a549351054
-deploy_ci_run_id: 
-deploy_ci_run_number: 
-deploy_ci_run_ts: 
-deployed_by: config-change-deploy (run 45288621946)
-deployed_at: "2026-11-23T23:25:41Z"
-source: drasah-config change on main (commit f08fe54) — image unchanged
-deploy_branch: vibe/mod-kingdom
-deploy_pr_title: feat(kingdom): kingdoms mod port on the new main — admin console + private-category permissions (#368, #412)
+deploy_ref: 497
+deploy_tree_url: https://github.com/jj-guild/botforge-services/tree/6dc3b57816fe6ad6399e1b0d34ddecf4885048ee
+deploy_ts: 1796741428
+deploy_commit_ts: 1796473465
+deploy_commit: 6dc3b57816fe6ad6399e1b0d34ddecf4885048ee
+deploy_ci_run_id: 48085726016
+deploy_ci_run_number: 2760
+deploy_ci_run_ts: 1796741283
+deployed_by: merlin-pinpin (/deploy)
+deployed_at: "2026-12-08T14:50:28Z"
+source: 
+deploy_branch: vibe/mod-kingdom-v3
+deploy_pr_title: feat(kingdom): the v3 port - Drasah's rework rebuilt on main's centralized seams, isofunctional (#368)
