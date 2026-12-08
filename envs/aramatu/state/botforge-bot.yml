@@ -1,20 +1,20 @@
 # Desired state of botforge-bot on the aramatu environment (ADR-0018).
 # Written by the deploy pipelines only (kingdoms-deployer GitHub App);
 # a push to this branch deploys this exact image.
-image: ghcr.io/jj-guild/botforge-services:pr-500-20261208200907-6e1ce43
-version_label: pr-500-20261208200907-6e1ce43
-deploy_url: https://github.com/jj-guild/botforge-services/pull/500#issuecomment-7529713215
+image: ghcr.io/jj-guild/botforge-services:pr-500-20261208211557-e1137c5
+version_label: pr-500-20261208211557-e1137c5
+deploy_url: https://github.com/jj-guild/botforge-services/pull/500#issuecomment-7531488034
 deploy_kind: pr
 deploy_ref: 500
-deploy_tree_url: https://github.com/jj-guild/botforge-services/tree/6e1ce431c78bd7a8dc24cd83b60b01ea68d3d34c
-deploy_ts: 1796760607
-deploy_commit_ts: 1796760021
-deploy_commit: 6e1ce431c78bd7a8dc24cd83b60b01ea68d3d34c
-deploy_ci_run_id: 48150300056
-deploy_ci_run_number: 2794
-deploy_ci_run_ts: 1796760515
+deploy_tree_url: https://github.com/jj-guild/botforge-services/tree/e1137c583a8c8b094e5904ec7a217b1f85eb04f4
+deploy_ts: 1796764618
+deploy_commit_ts: 1796764179
+deploy_commit: e1137c583a8c8b094e5904ec7a217b1f85eb04f4
+deploy_ci_run_id: 48163086941
+deploy_ci_run_number: 2800
+deploy_ci_run_ts: 1796764522
 deployed_by: Ozymendias (/deploy)
-deployed_at: "2026-12-08T20:10:07Z"
+deployed_at: "2026-12-08T21:16:58Z"
 source: 
 deploy_branch: vibe/mod-pong
 deploy_pr_title: pong: vibe/mod-pong integration holder (stabilization toward main on owner confirmation)
