@@ -1,20 +1,20 @@
 # Desired state of botforge-bot on the aramatu environment (ADR-0018).
 # Written by the deploy pipelines only (kingdoms-deployer GitHub App);
 # a push to this branch deploys this exact image.
-image: ghcr.io/jj-guild/botforge-services:pr-500-20261208115434-6b56285
-version_label: pr-500-20261208115434-6b56285
-deploy_url: https://github.com/jj-guild/botforge-services/pull/500#issuecomment-7516066126
+image: ghcr.io/jj-guild/botforge-services:pr-500-20261208121205-6b56285
+version_label: pr-500-20261208121205-6b56285
+deploy_url: https://github.com/jj-guild/botforge-services/pull/500#issuecomment-7516498222
 deploy_kind: pr
 deploy_ref: 500
 deploy_tree_url: https://github.com/jj-guild/botforge-services/tree/6b562859a52c905d680d9a79ad9cf6cb726a7447
-deploy_ts: 1796730924
+deploy_ts: 1796731982
 deploy_commit_ts: 1796729049
 deploy_commit: 6b562859a52c905d680d9a79ad9cf6cb726a7447
-deploy_ci_run_id: 48054097849
-deploy_ci_run_number: 2743
-deploy_ci_run_ts: 1796730795
+deploy_ci_run_id: 48057088696
+deploy_ci_run_number: 2745
+deploy_ci_run_ts: 1796731886
 deployed_by: Ozymendias (/deploy)
-deployed_at: "2026-12-08T11:55:24Z"
+deployed_at: "2026-12-08T12:13:02Z"
 source: 
 deploy_branch: vibe/mod-pong
 deploy_pr_title: pong: vibe/mod-pong integration holder (stabilization toward main on owner confirmation)
