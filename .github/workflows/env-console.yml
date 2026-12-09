@@ -59,7 +59,7 @@ on:
         default: ""
 
 permissions:
-  contents: read
+  contents: write  # TEMP DIAG botforge-services#497 (was: read) — revert after
 
 concurrency:
   group: env-console-${{ inputs.environment }}
@@ -139,6 +139,8 @@ jobs:
           # exec only talks to the already-running container.
           DISCORD_TOKEN: ${{ secrets.DISCORD_TOKEN }}
         run: |
+
+          set -o pipefail
           cd "envs/${ENVIRONMENT}"
           state="state/botforge-bot.yml"
           pinned="$(grep -E '^image:' "$state" | head -1 | cut -d' ' -f2-)"
@@ -154,7 +156,20 @@ jobs:
           if [[ -n "${CATEGORIES}" ]]; then
             CLI_ARGS+=(--categories "${CATEGORIES}")
           fi
-          timeout 1500 docker compose exec -T botforge-bot python -m botforge.cli.console_ops "${CLI_ARGS[@]}"
+          timeout 1500 docker compose exec -T botforge-bot python -m botforge.cli.console_ops "${CLI_ARGS[@]}" 2>&1 | tee /tmp/console-output.txt
+      - name: Post the console output to the state branch (temporary diagnostic)
+        if: always() && inputs.environment == 'drasah'
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git checkout -- . 2>/dev/null || true
+          mkdir -p diagnostics
+          cp /tmp/console-output.txt diagnostics/console-output.txt || echo "(no output captured)" > diagnostics/console-output.txt
+          git add diagnostics/console-output.txt
+          git commit -m "chore(diag): capture the console output (botforge-services#497)"
+          git push origin HEAD:deploy/drasah
+        env:
+          GITHUB_TOKEN: ${{ github.token }}
       - name: Console report
         if: always()
         run: |
