@@ -1,0 +1,26 @@
+INFO discord.client: logging in using static token
+INFO discord.gateway: Shard ID None has connected to Gateway (Session ID: ca9cc78c41066210d59a1c66cef451f7).
+=== console install on guild 1556380699282636850 (Kingdoms_testing) ===
+INFO botforge.registration.seam: AOE2 PROFILE SEAM provider_uri=botforge-game-aoe2:50071
+WARNING discord.http: We are being rate limited. PUT https://discord.com/api/v10/channels/1579886617718685706/permissions/1579886571979669715 responded with 429. Retrying in 4.72 seconds.
+WARNING discord.http: We are being rate limited. PUT https://discord.com/api/v10/channels/1579886624731304049/permissions/1579886571979669715 responded with 429. Retrying in 4.79 seconds.
+WARNING discord.http: We are being rate limited. PUT https://discord.com/api/v10/channels/1579886632012750918/permissions/1579886571979669715 responded with 429. Retrying in 4.78 seconds.
+WARNING discord.http: We are being rate limited. PUT https://discord.com/api/v10/channels/1579886640661405740/permissions/1579886571979669715 responded with 429. Retrying in 4.76 seconds.
+WARNING discord.http: We are being rate limited. PUT https://discord.com/api/v10/channels/1579886648316141578/permissions/1579886571979669715 responded with 429. Retrying in 4.79 seconds.
+WARNING discord.http: We are being rate limited. PUT https://discord.com/api/v10/channels/1579886655584608367/permissions/1579886571979669715 responded with 429. Retrying in 4.76 seconds.
+WARNING discord.http: We are being rate limited. PUT https://discord.com/api/v10/channels/1579886662731702412/permissions/1579886571979669715 responded with 429. Retrying in 4.75 seconds.
+WARNING discord.http: We are being rate limited. PUT https://discord.com/api/v10/channels/1579886669547438312/permissions/1579886571979669715 responded with 429. Retrying in 4.77 seconds.
+INFO botforge.live_activity: players forum gap-fill STOP: no known profiles (guild 1556380699282636850)
+WARNING botforge.discord.console_ops_runner: CONSOLE OPS admin surface ensure failed
+Traceback (most recent call last):
+  File "/app/src/botforge/discord/console_ops_runner.py", line 400, in _ensure_admin_surface
+    await service.set_channel(guild_id, scope_admin, admin_ids)
+  File "/app/src/botforge/core/services/admin_channel.py", line 219, in set_channel
+    raise ValueError(f"channel {channel_id} does not exist in guild {guild_id}")
+ValueError: channel 1579886756348698644 does not exist in guild 1556380699282636850
+Grants updated: mods ['kingdom'], games ['aoe2'].
+kingdom: 26 channel(s) provisioned in its folder.
+1 mod(s) provisioned (roles + folder + channels).
+players forum: swept (0 card(s) moved; posts ensured).
+admin surface: failed (see the logs).
+machine room: the service channels already sit in the mod's home.
