@@ -1,20 +1,42 @@
 INFO discord.client: logging in using static token
-INFO discord.gateway: Shard ID None has connected to Gateway (Session ID: 35e9fbd71e20195255a2aeac2001ce1a).
-=== console install on guild 1556380699282636850 (Kingdoms_testing) ===
+INFO discord.gateway: Shard ID None has connected to Gateway (Session ID: 459a15e41038d9a42c39c0493a73b60b).
+=== console discord-init on guild 1556380699282636850 (Kingdoms_testing) ===
+--- discord-init step 1/4: nuke
+WARNING botforge.discord.console: CONSOLE nuke role skipped (above the bot): admin
+nuke done: 13 channel(s), 2 role(s) deleted
+language reset to fr.
+--- discord-init step 2/4: reset-data
+reset-data channel_access_policies: 0 document(s)
+reset-data channels: 1 document(s)
+reset-data guild_access: 1 document(s)
+reset-data guild_settings: 1 document(s)
+reset-data platform_messages: 27 document(s)
+reset-data registrations: 0 document(s)
+reset-data role_mappings: 0 document(s)
+reset-data seasons: 0 document(s)
+reset-data staff: 0 document(s)
+reset-data workflow_states: 0 document(s)
+--- discord-init step 3/4: install
 INFO botforge.registration.seam: AOE2 PROFILE SEAM provider_uri=botforge-game-aoe2:50071
-WARNING discord.http: We are being rate limited. PUT https://discord.com/api/v10/channels/1579886617718685706/permissions/1579886571979669715 responded with 429. Retrying in 4.77 seconds.
-WARNING discord.http: We are being rate limited. PUT https://discord.com/api/v10/channels/1579886624731304049/permissions/1579886571979669715 responded with 429. Retrying in 4.76 seconds.
-WARNING discord.http: We are being rate limited. PUT https://discord.com/api/v10/channels/1579886632012750918/permissions/1579886571979669715 responded with 429. Retrying in 4.73 seconds.
-WARNING discord.http: We are being rate limited. PUT https://discord.com/api/v10/channels/1579886640661405740/permissions/1579886571979669715 responded with 429. Retrying in 4.80 seconds.
-WARNING discord.http: We are being rate limited. PUT https://discord.com/api/v10/channels/1579886648316141578/permissions/1579886571979669715 responded with 429. Retrying in 4.79 seconds.
-WARNING discord.http: We are being rate limited. PUT https://discord.com/api/v10/channels/1579886655584608367/permissions/1579886571979669715 responded with 429. Retrying in 4.78 seconds.
-WARNING discord.http: We are being rate limited. PUT https://discord.com/api/v10/channels/1579886662731702412/permissions/1579886571979669715 responded with 429. Retrying in 4.72 seconds.
-WARNING discord.http: We are being rate limited. PUT https://discord.com/api/v10/channels/1579886669547438312/permissions/1579886571979669715 responded with 429. Retrying in 4.46 seconds.
-INFO botforge.live_activity: players forum gap-fill STOP: no known profiles (guild 1556380699282636850)
-INFO botforge.discord.console_ops_runner: CONSOLE OPS the scope-declared admin salon 1579886756348698644 is dead — the resolution seam heals
+INFO botforge.core.roles: BOT-ADMINS ROLE CREATED (guild 1556380699282636850, role 1580694357080674445)
 Grants updated: mods ['kingdom'], games ['aoe2'].
 kingdom: 26 channel(s) provisioned in its folder.
 1 mod(s) provisioned (roles + folder + channels).
 players forum: swept (0 card(s) moved; posts ensured).
-admin surface: channel <#1580054081878360174> ensured, 2 BOT_ADMIN(s) synced.
+admin surface: channel <#1580694355721846824> ensured, 2 BOT_ADMIN(s) synced.
 machine room: folded the home surface(s) into the mod's home.
+--- discord-init step 4/4: ensure-tree
+INFO botforge.registration.seam: AOE2 PROFILE SEAM provider_uri=botforge-game-aoe2:50071
+WARNING discord.http: We are being rate limited. PATCH https://discord.com/api/v10/guilds/1556380699282636850/channels responded with 429. Retrying in 7.76 seconds.
+INFO botforge.views.declared: VIEWS declared by mod kingdom: 87 views
+INFO botforge.views.declared: VIEWS declared from config: 102 views
+INFO botforge.scope_surfaces: scope syncs REPAIR (1556380699282636850): sync games (posts=56)
+INFO botforge.scope_surfaces: scope syncs REPAIR (1556380699282636850): the syncs ran in 314.3s (posts=112)
+INFO botforge.live_activity: players forum seed STOP: no known profiles (guild 1556380699282636850)
+INFO botforge.live_activity: players forum gap-fill STOP: no known profiles (guild 1556380699282636850)
+games/aoe2: 7 channel(s) ensured.
+games/aoe2: 2 pin(s) ensured, 56 catalog post(s) synced.
+players forum: swept (0 card(s) moved; posts ensured).
+admin surface: channel <#1580694355721846824> ensured, 2 BOT_ADMIN(s) synced.
+machine room: folded the home surface(s) into the mod's home.
+discord-init complete — the tree, the pins and the players forum are live.
