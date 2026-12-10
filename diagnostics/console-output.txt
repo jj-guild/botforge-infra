@@ -1,15 +1,15 @@
 INFO discord.client: logging in using static token
-INFO discord.gateway: Shard ID None has connected to Gateway (Session ID: 857f3c2f50c786bc50bc553b4b3e631c).
+INFO discord.gateway: Shard ID None has connected to Gateway (Session ID: 35e9fbd71e20195255a2aeac2001ce1a).
 === console install on guild 1556380699282636850 (Kingdoms_testing) ===
 INFO botforge.registration.seam: AOE2 PROFILE SEAM provider_uri=botforge-game-aoe2:50071
-WARNING discord.http: We are being rate limited. PUT https://discord.com/api/v10/channels/1579886617718685706/permissions/1579886571979669715 responded with 429. Retrying in 4.79 seconds.
-WARNING discord.http: We are being rate limited. PUT https://discord.com/api/v10/channels/1579886624731304049/permissions/1579886571979669715 responded with 429. Retrying in 4.74 seconds.
-WARNING discord.http: We are being rate limited. PUT https://discord.com/api/v10/channels/1579886632012750918/permissions/1579886571979669715 responded with 429. Retrying in 4.75 seconds.
+WARNING discord.http: We are being rate limited. PUT https://discord.com/api/v10/channels/1579886617718685706/permissions/1579886571979669715 responded with 429. Retrying in 4.77 seconds.
+WARNING discord.http: We are being rate limited. PUT https://discord.com/api/v10/channels/1579886624731304049/permissions/1579886571979669715 responded with 429. Retrying in 4.76 seconds.
+WARNING discord.http: We are being rate limited. PUT https://discord.com/api/v10/channels/1579886632012750918/permissions/1579886571979669715 responded with 429. Retrying in 4.73 seconds.
 WARNING discord.http: We are being rate limited. PUT https://discord.com/api/v10/channels/1579886640661405740/permissions/1579886571979669715 responded with 429. Retrying in 4.80 seconds.
-WARNING discord.http: We are being rate limited. PUT https://discord.com/api/v10/channels/1579886648316141578/permissions/1579886571979669715 responded with 429. Retrying in 4.78 seconds.
-WARNING discord.http: We are being rate limited. PUT https://discord.com/api/v10/channels/1579886655584608367/permissions/1579886571979669715 responded with 429. Retrying in 4.80 seconds.
-WARNING discord.http: We are being rate limited. PUT https://discord.com/api/v10/channels/1579886662731702412/permissions/1579886571979669715 responded with 429. Retrying in 4.76 seconds.
-WARNING discord.http: We are being rate limited. PUT https://discord.com/api/v10/channels/1579886669547438312/permissions/1579886571979669715 responded with 429. Retrying in 4.73 seconds.
+WARNING discord.http: We are being rate limited. PUT https://discord.com/api/v10/channels/1579886648316141578/permissions/1579886571979669715 responded with 429. Retrying in 4.79 seconds.
+WARNING discord.http: We are being rate limited. PUT https://discord.com/api/v10/channels/1579886655584608367/permissions/1579886571979669715 responded with 429. Retrying in 4.78 seconds.
+WARNING discord.http: We are being rate limited. PUT https://discord.com/api/v10/channels/1579886662731702412/permissions/1579886571979669715 responded with 429. Retrying in 4.72 seconds.
+WARNING discord.http: We are being rate limited. PUT https://discord.com/api/v10/channels/1579886669547438312/permissions/1579886571979669715 responded with 429. Retrying in 4.46 seconds.
 INFO botforge.live_activity: players forum gap-fill STOP: no known profiles (guild 1556380699282636850)
 INFO botforge.discord.console_ops_runner: CONSOLE OPS the scope-declared admin salon 1579886756348698644 is dead — the resolution seam heals
 Grants updated: mods ['kingdom'], games ['aoe2'].
@@ -17,4 +17,4 @@ kingdom: 26 channel(s) provisioned in its folder.
 1 mod(s) provisioned (roles + folder + channels).
 players forum: swept (0 card(s) moved; posts ensured).
 admin surface: channel <#1580054081878360174> ensured, 2 BOT_ADMIN(s) synced.
-machine room: the service channels already sit in the mod's home. — the home surface's stored salon 1579886717438001305 is dead and no live channel carries its name.
+machine room: folded the home surface(s) into the mod's home.
