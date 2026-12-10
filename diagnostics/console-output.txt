@@ -1,16 +1,24 @@
 INFO discord.client: logging in using static token
-INFO discord.gateway: Shard ID None has connected to Gateway (Session ID: 459a15e41038d9a42c39c0493a73b60b).
+INFO discord.gateway: Shard ID None has connected to Gateway (Session ID: 8e38135d14494e0e594f39ac0231855a).
 === console discord-init on guild 1556380699282636850 (Kingdoms_testing) ===
 --- discord-init step 1/4: nuke
 WARNING botforge.discord.console: CONSOLE nuke role skipped (above the bot): admin
-nuke done: 13 channel(s), 2 role(s) deleted
+nuke done: 37 channel(s), 10 role(s) deleted
 language reset to fr.
 --- discord-init step 2/4: reset-data
 reset-data channel_access_policies: 0 document(s)
 reset-data channels: 1 document(s)
 reset-data guild_access: 1 document(s)
 reset-data guild_settings: 1 document(s)
-reset-data platform_messages: 27 document(s)
+reset-data kingdom:kingdoms_ffa: 1 document(s)
+reset-data kingdom:kingdoms_kingdoms: 3 document(s)
+reset-data kingdom:kingdoms_lords: 2 document(s)
+reset-data kingdom:kingdoms_realms: 2 document(s)
+reset-data kingdom:kingdoms_season_archives: 6 document(s)
+reset-data kingdom:kingdoms_seasons: 1 document(s)
+reset-data kingdom:kingdoms_territories: 26 document(s)
+reset-data platform_messages: 19 document(s)
+reset-data redis:mod:kingdom: 2 document(s)
 reset-data registrations: 0 document(s)
 reset-data role_mappings: 0 document(s)
 reset-data seasons: 0 document(s)
@@ -18,25 +26,29 @@ reset-data staff: 0 document(s)
 reset-data workflow_states: 0 document(s)
 --- discord-init step 3/4: install
 INFO botforge.registration.seam: AOE2 PROFILE SEAM provider_uri=botforge-game-aoe2:50071
-INFO botforge.core.roles: BOT-ADMINS ROLE CREATED (guild 1556380699282636850, role 1580694357080674445)
+WARNING botforge.discord.panels_provisioning: panels provisioning: stored channel mod/kingdom/territory no longer matches the declaration (mismatch: category, declared text, found TextChannel) — recreating
+WARNING botforge.discord.panels_provisioning: panels provisioning: stored channel mod/kingdom/tavern no longer matches the declaration (mismatch: category, declared text, found TextChannel) — recreating
+WARNING botforge.discord.panels_provisioning: panels provisioning: stored channel mod/kingdom/admin no longer matches the declaration (mismatch: category, declared text, found TextChannel) — recreating
+INFO botforge.core.roles: BOT-ADMINS ROLE CREATED (guild 1556380699282636850, role 1580706817905000658)
 Grants updated: mods ['kingdom'], games ['aoe2'].
 kingdom: 26 channel(s) provisioned in its folder.
 1 mod(s) provisioned (roles + folder + channels).
 players forum: swept (0 card(s) moved; posts ensured).
-admin surface: channel <#1580694355721846824> ensured, 2 BOT_ADMIN(s) synced.
+admin surface: channel <#1580706816441061529> ensured, 2 BOT_ADMIN(s) synced.
 machine room: folded the home surface(s) into the mod's home.
 --- discord-init step 4/4: ensure-tree
 INFO botforge.registration.seam: AOE2 PROFILE SEAM provider_uri=botforge-game-aoe2:50071
-WARNING discord.http: We are being rate limited. PATCH https://discord.com/api/v10/guilds/1556380699282636850/channels responded with 429. Retrying in 7.76 seconds.
+WARNING discord.http: We are being rate limited. PATCH https://discord.com/api/v10/guilds/1556380699282636850/channels responded with 429. Retrying in 6.96 seconds.
 INFO botforge.views.declared: VIEWS declared by mod kingdom: 87 views
 INFO botforge.views.declared: VIEWS declared from config: 102 views
 INFO botforge.scope_surfaces: scope syncs REPAIR (1556380699282636850): sync games (posts=56)
-INFO botforge.scope_surfaces: scope syncs REPAIR (1556380699282636850): the syncs ran in 314.3s (posts=112)
+INFO botforge.scope_surfaces: scope syncs REPAIR (1556380699282636850): the syncs ran in 314.1s (posts=112)
 INFO botforge.live_activity: players forum seed STOP: no known profiles (guild 1556380699282636850)
 INFO botforge.live_activity: players forum gap-fill STOP: no known profiles (guild 1556380699282636850)
+INFO botforge.logs.discord: BOT LOGS default policy applied: guild=1556380699282636850 channel=1580707413001113662
 games/aoe2: 7 channel(s) ensured.
 games/aoe2: 2 pin(s) ensured, 56 catalog post(s) synced.
 players forum: swept (0 card(s) moved; posts ensured).
-admin surface: channel <#1580694355721846824> ensured, 2 BOT_ADMIN(s) synced.
-machine room: folded the home surface(s) into the mod's home.
+admin surface: channel <#1580706816441061529> ensured, 2 BOT_ADMIN(s) synced.
+machine room: folded the home, logs (adopted+folded) surface(s) into the mod's home.
 discord-init complete — the tree, the pins and the players forum are live.
