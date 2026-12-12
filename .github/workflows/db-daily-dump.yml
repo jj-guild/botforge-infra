@@ -20,7 +20,7 @@ on:
         description: "Environment to dump (all = every environment)"
         required: true
         type: choice
-        options: [all, test, prod]
+        options: [all, aramatu, drasah, merlin, prod, test]
 
 permissions:
   contents: read
@@ -36,7 +36,7 @@ jobs:
     strategy:
       fail-fast: false
       matrix:
-        environment: ${{ github.event_name == 'workflow_dispatch' && inputs.environment != 'all' && fromJSON(format('["{0}"]', inputs.environment)) || fromJSON('["test", "prod"]') }}
+        environment: ${{ github.event_name == 'workflow_dispatch' && inputs.environment != 'all' && fromJSON(format('["{0}"]', inputs.environment)) || fromJSON('["aramatu", "drasah", "merlin", "prod", "test"]') }}
     steps:
       - name: Check out the environment configuration
         uses: actions/checkout@v4
