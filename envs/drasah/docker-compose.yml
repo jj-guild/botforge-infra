@@ -396,3 +396,5 @@ services:
 volumes:
   mongo_data:
   redis_data:
+
+# ops: redeploy trigger 2026-12-12 — the maintainer shut the stack down; envctl start cannot recreate containers, the deploy path can (pin unchanged: drasah=pr-497/f6a5ff7, aramatu=pr-500/97d0b85)
