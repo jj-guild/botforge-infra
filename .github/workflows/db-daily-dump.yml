@@ -54,6 +54,6 @@ jobs:
         uses: actions/upload-artifact@v4
         with:
           name: db-dump-${{ matrix.environment }}-${{ github.run_id }}
-          path: /opt/botforge/backup/${{ matrix.environment }}-*.archive.gz
+          path: /opt/botforge/backup/${{ matrix.environment }}/${{ matrix.environment }}-*.archive.gz
           retention-days: 90
           if-no-files-found: error
