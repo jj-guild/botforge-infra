@@ -30,6 +30,26 @@ die() { echo "[backup:${ENVIRONMENT}] ERROR: $*" >&2; exit 1; }
 [[ " ${ENVIRONMENTS[*]} " == *" ${ENVIRONMENT} "* ]] || usage
 [[ -f "${COMPOSE_FILE}" ]] || die "missing compose file: ${COMPOSE_FILE}"
 
+# docker compose (exec/cp) interpolates the whole file before running the
+# command — the fail-closed substitutions (DISCORD_TOKEN, BOTFORGE_IMAGE)
+# must resolve even though the dump never touches the bot's services
+# (same substitution inputs as envlogs.sh). The token is a placeholder:
+# the bot's containers are never started here, and the pinned image
+# comes from the deploy pipeline's export or the state file (ADR-0018),
+# never a guess.
+if [[ -z "${BOTFORGE_IMAGE:-}" ]]; then
+    STATE_FILE="${REPO_ROOT}/envs/${ENVIRONMENT}/state/botforge-bot.yml"
+    if [[ -f "${STATE_FILE}" ]]; then
+        pinned_image="$(grep -E '^image:' "${STATE_FILE}" | head -1 | cut -d' ' -f2-)"
+        [[ -n "${pinned_image:-}" ]] || die "state file ${STATE_FILE} has no image"
+        export BOTFORGE_IMAGE="${pinned_image}"
+    else
+        die "neither BOTFORGE_IMAGE nor a pinned state file (${STATE_FILE}) is present"
+    fi
+fi
+export DISCORD_TOKEN="${DISCORD_TOKEN:-backup-placeholder-token}"
+
+
 mkdir -p "${BACKUP_DIR}"
 TIMESTAMP="$(date -u +%Y%m%dT%H%M%SZ)"
 MONGO_ARCHIVE="${BACKUP_DIR}/${ENVIRONMENT}-${TIMESTAMP}.archive.gz"
