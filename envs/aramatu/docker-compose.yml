@@ -391,3 +391,5 @@ services:
       timeout: 5s
       retries: 5
     restart: unless-stopped
+
+# ops: redeploy trigger 2026-12-12 — the maintainer shut the stack down; envctl start cannot recreate containers, the deploy path can (pin unchanged: drasah=pr-497/f6a5ff7, aramatu=pr-500/97d0b85)
