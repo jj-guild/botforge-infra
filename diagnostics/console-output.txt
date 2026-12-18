@@ -1,43 +1,14 @@
 INFO discord.client: logging in using static token
-INFO discord.gateway: Shard ID None has connected to Gateway (Session ID: 52eb3ce7260a33bd924700bb91b2abcf).
-=== console discord-init on guild 1556380699282636850 (Kingdoms_testing) ===
---- discord-init step 1/4: nuke
-WARNING botforge.discord.console: CONSOLE nuke role skipped (above the bot): admin
-nuke done: 68 channel(s), 10 role(s) deleted
-language reset to en.
---- discord-init step 2/4: reset-data
-reset-data channel_access_policies: 0 document(s)
-reset-data channels: 0 document(s)
-reset-data guild_access: 1 document(s)
-reset-data guild_settings: 1 document(s)
-reset-data platform_messages: 17 document(s)
-reset-data redis:mod:kingdom: 0 document(s)
-reset-data registrations: 0 document(s)
-reset-data role_mappings: 0 document(s)
-reset-data seasons: 0 document(s)
-reset-data staff: 0 document(s)
-reset-data workflow_states: 0 document(s)
---- discord-init step 3/4: install
+INFO discord.gateway: Shard ID None has connected to Gateway (Session ID: 86c39076ff6b8857abf506ce125d51ae).
+=== console ensure-tree on guild 1556380699282636850 (Kingdoms_testing) ===
 INFO botforge.registration.seam: AOE2 PROFILE SEAM provider_uri=botforge-game-aoe2:50071
-INFO botforge.core.roles: BOT-ADMINS ROLE CREATED (guild 1556380699282636850, role 1583600487570211006)
-Grants updated: mods ['kingdom'], games ['aoe2'].
-kingdom: 26 channel(s) provisioned in its folder.
-1 mod(s) provisioned (roles + folder + channels).
-players forum: swept (0 card(s) moved; posts ensured).
-admin surface: channel <#1583600486395813932> ensured, 2 BOT_ADMIN(s) synced.
-machine room: folded the home surface(s) into the mod's home.
---- discord-init step 4/4: ensure-tree
-INFO botforge.registration.seam: AOE2 PROFILE SEAM provider_uri=botforge-game-aoe2:50071
-WARNING discord.http: We are being rate limited. PATCH https://discord.com/api/v10/guilds/1556380699282636850/channels responded with 429. Retrying in 7.73 seconds.
+WARNING botforge.discord.panels_provisioning: panels provisioning: the category gate for 1583600500605976711 did not converge — the next pass re-asserts it
 INFO botforge.views.declared: VIEWS declared by mod kingdom: 87 views
 INFO botforge.views.declared: VIEWS declared from config: 102 views
-INFO botforge.scope_surfaces: scope syncs REPAIR (1556380699282636850): sync games (posts=56)
-INFO botforge.scope_surfaces: scope syncs REPAIR (1556380699282636850): the syncs ran in 314.6s (posts=112)
-INFO botforge.live_activity: players forum seed STOP: no known profiles (guild 1556380699282636850)
+INFO botforge.scope_surfaces: scope syncs REPAIR (1556380699282636850): the syncs ran in 42.6s (posts=0)
 INFO botforge.live_activity: players forum gap-fill STOP: no known profiles (guild 1556380699282636850)
 games/aoe2: 7 channel(s) ensured.
-games/aoe2: 2 pin(s) ensured, 56 catalog post(s) synced.
+games/aoe2: 2 pin(s) ensured, 0 catalog post(s) synced.
 players forum: swept (0 card(s) moved; posts ensured).
 admin surface: channel <#1583600486395813932> ensured, 2 BOT_ADMIN(s) synced.
 machine room: folded the home surface(s) into the mod's home.
-discord-init complete — the tree, the pins and the players forum are live.
