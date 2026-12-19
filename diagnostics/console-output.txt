@@ -1,32 +1,11 @@
 INFO discord.client: logging in using static token
-INFO discord.gateway: Shard ID None has connected to Gateway (Session ID: 1b1eef72b63b760a9ae5d7989859f9db).
+INFO discord.gateway: Shard ID None has connected to Gateway (Session ID: 85221c60acd5a5660ceb388c21192766).
 === console ensure-tree on guild 1556380699282636850 (Kingdoms_testing) ===
 INFO botforge.registration.seam: AOE2 PROFILE SEAM provider_uri=botforge-game-aoe2:50071
 WARNING botforge.discord.panels_provisioning: panels provisioning: the category gate for 1583600500605976711 (⚔️ Age of Empires II) did not converge — the next pass re-asserts it
 INFO botforge.views.declared: VIEWS declared by mod kingdom: 87 views
 INFO botforge.views.declared: VIEWS declared from config: 102 views
-WARNING botforge.scope_surfaces: scope sync failed (games, guild 1556380699282636850) — best-effort
-Traceback (most recent call last):
-  File "/app/src/botforge/discord/scope_surfaces.py", line 57, in run_scope_syncs
-    actions += await sync(guild_id, bot)
-               ^^^^^^^^^^^^^^^^^^^^^^^^^
-  File "/app/src/botforge/core/services/entity_forum.py", line 297, in _sync
-    return await sync_entity_forum(guild_id, bot, spec)
-           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
-  File "/app/src/botforge/core/services/entity_forum.py", line 155, in sync_entity_forum
-    return await _sync_entity_forum_locked(guild_id, bot, spec)
-           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
-  File "/app/src/botforge/core/services/entity_forum.py", line 180, in _sync_entity_forum_locked
-    actions += await _sync_one_forum(guild_id, bot, spec, platform, scope, channel_key, members)
-               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
-  File "/app/src/botforge/core/services/entity_forum.py", line 239, in _sync_one_forum
-    await thread.delete(reason=f"botforge: entity {name} no longer exists")
-  File "/app/.venv/lib/python3.12/site-packages/discord/threads.py", line 880, in delete
-    await self._state.http.delete_channel(self.id, reason=reason)
-  File "/app/.venv/lib/python3.12/site-packages/discord/http.py", line 774, in request
-    raise NotFound(response, data)
-discord.errors.NotFound: 404 Not Found (error code: 10003): Unknown Channel
-INFO botforge.scope_surfaces: scope syncs REPAIR (1556380699282636850): the syncs ran in 46.5s (posts=0)
+INFO botforge.scope_surfaces: scope syncs REPAIR (1556380699282636850): the syncs ran in 45.0s (posts=0)
 INFO botforge.live_activity: players forum gap-fill STOP: no known profiles (guild 1556380699282636850)
 games/aoe2: 7 channel(s) ensured.
 games/aoe2: 2 pin(s) ensured, 0 catalog post(s) synced.
