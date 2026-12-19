@@ -89,7 +89,7 @@ jobs:
         run: |
           [[ "${INPUT_ENV}" =~ ^[a-z0-9-]+$ ]] || { echo "::error::invalid environment name"; exit 1; }
           case "${INPUT_ACTION}" in
-            clean-managed|nuke|reset-data|install|ensure-tree|discord-init) ;;
+            clean-managed|nuke|reset-data|install|ensure-tree|discord-init|adm-audit) ;;
             *) echo "::error::unknown console action '${INPUT_ACTION}'"; exit 1 ;;
           esac
           if [[ "${INPUT_ENV}" == prod ]]; then
@@ -154,7 +154,44 @@ jobs:
           if [[ -n "${CATEGORIES}" ]]; then
             CLI_ARGS+=(--categories "${CATEGORIES}")
           fi
-          timeout 1500 docker compose exec -T botforge-bot python -m botforge.cli.console_ops "${CLI_ARGS[@]}"
+          # the agents' eyes: the ADM structure audit lands on a git branch
+          # the agents can read (structure + gates only, no content) —
+          # stdout of the OTHER actions keeps going to the run log only
+          if [[ "${ACTION}" == adm-audit ]]; then
+            CLI_ARGS+=(--structure)
+            timeout 1500 docker compose exec -T botforge-bot python -m botforge.cli.console_ops "${CLI_ARGS[@]}" \
+              | tee "${GITHUB_WORKSPACE}/adm-audit.txt"
+          else
+            timeout 1500 docker compose exec -T botforge-bot python -m botforge.cli.console_ops "${CLI_ARGS[@]}"
+          fi
+      - name: Mint the kingdoms-deployer App token (audit-dump writer)
+        if: always() && steps.env.outputs.action == 'adm-audit'
+        id: app-token
+        uses: actions/create-github-app-token@v3
+        with:
+          app-id: ${{ secrets.BOTFORGE_DEPLOYER_APP_ID }}
+          private-key: ${{ secrets.BOTFORGE_DEPLOYER_APP_PRIVATE_KEY }}
+          owner: jj-guild
+          repositories: botforge-infra
+      - name: Publish the ADM structure audit to the adm-dump branch
+        if: always() && steps.env.outputs.action == 'adm-audit'
+        env:
+          APP_TOKEN: ${{ steps.app-token.outputs.token }}
+          ENVIRONMENT: ${{ steps.env.outputs.name }}
+        run: |
+          [[ -s "${GITHUB_WORKSPACE}/adm-audit.txt" ]] \
+            || { echo "no audit output to publish — nothing to read"; exit 0; }
+          git config --global user.name "kingdoms-deployer[bot]"
+          git config --global user.email "noreply@jj-guild.org"
+          git remote set-url origin \
+            "https://x-access-token:${APP_TOKEN}@github.com/jj-guild/botforge-infra.git"
+          git checkout -B "adm-dump/${ENVIRONMENT}"
+          mkdir -p adm
+          cp "${GITHUB_WORKSPACE}/adm-audit.txt" "adm/${ENVIRONMENT}-structure-audit.txt"
+          git add adm
+          git commit -m "adm: publish the ${ENVIRONMENT} structure audit (the agents' eyes)" \
+            || { echo "nothing new to commit"; exit 0; }
+          git push --force origin "adm-dump/${ENVIRONMENT}"
       - name: Console report
         if: always()
         run: |
