@@ -1,20 +1,20 @@
 # Desired state of botforge-bot on the drasah environment (ADR-0018).
 # Written by the deploy pipelines only (kingdoms-deployer GitHub App);
 # a push to this branch deploys this exact image.
-image: ghcr.io/jj-guild/botforge-services:pr-497-20261219094400-4397d40
-version_label: pr-497-20261219094400-4397d40
-deploy_url: https://github.com/jj-guild/botforge-services/pull/497#issuecomment-7864828318
+image: ghcr.io/jj-guild/botforge-services:pr-497-20261219181147-76942a8
+version_label: pr-497-20261219181147-76942a8
+deploy_url: https://github.com/jj-guild/botforge-services/pull/497#issuecomment-7872174832
 deploy_kind: pr
 deploy_ref: 497
-deploy_tree_url: https://github.com/jj-guild/botforge-services/tree/4397d407e9883bb30d63f2664cd3baf61559a294
-deploy_ts: 1797673485
-deploy_commit_ts: 1797673372
-deploy_commit: 4397d407e9883bb30d63f2664cd3baf61559a294
-deploy_ci_run_id: 50472169794
-deploy_ci_run_number: 3003
-deploy_ci_run_ts: 1797673381
+deploy_tree_url: https://github.com/jj-guild/botforge-services/tree/76942a8f2b18fa70f9e0f10318916fe70f54e62c
+deploy_ts: 1797703961
+deploy_commit_ts: 1797703832
+deploy_commit: 76942a8f2b18fa70f9e0f10318916fe70f54e62c
+deploy_ci_run_id: 50521790550
+deploy_ci_run_number: 3022
+deploy_ci_run_ts: 1797703841
 deployed_by: Drasahaoe (/deploy)
-deployed_at: "2026-12-19T09:44:45Z"
+deployed_at: "2026-12-19T18:12:41Z"
 source: 
 deploy_branch: vibe/mod-kingdom-v3
 deploy_pr_title: feat(kingdom): the v3 port - Drasah's rework rebuilt on main's centralized seams, isofunctional (#368)
