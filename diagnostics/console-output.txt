@@ -1,21 +1,11 @@
 INFO discord.client: logging in using static token
-INFO discord.gateway: Shard ID None has connected to Gateway (Session ID: d7fef723af18e6c4c578a780746ff7f4).
-=== console reset-data on guild 1556380699282636850 (Kingdoms_testing) ===
-reset-data channel_access_policies: 0 document(s)
-reset-data channels: 1 document(s)
-reset-data guild_access: 1 document(s)
-reset-data guild_settings: 1 document(s)
-reset-data kingdom:kingdoms_ffa: 1 document(s)
-reset-data kingdom:kingdoms_kingdoms: 3 document(s)
-reset-data kingdom:kingdoms_lords: 2 document(s)
-reset-data kingdom:kingdoms_realms: 2 document(s)
-reset-data kingdom:kingdoms_season_archives: 1 document(s)
-reset-data kingdom:kingdoms_seasons: 1 document(s)
-reset-data kingdom:kingdoms_territories: 18 document(s)
-reset-data platform_messages: 19 document(s)
-reset-data redis:mod:kingdom: 2 document(s)
-reset-data registrations: 0 document(s)
-reset-data role_mappings: 0 document(s)
-reset-data seasons: 0 document(s)
-reset-data staff: 0 document(s)
-reset-data workflow_states: 0 document(s)
+INFO discord.gateway: Shard ID None has connected to Gateway (Session ID: 638dc9f83fc3b484cc9db9a761db4871).
+=== console install on guild 1556380699282636850 (Kingdoms_testing) ===
+INFO botforge.registration.seam: AOE2 PROFILE SEAM provider_uri=botforge-game-aoe2:50071
+INFO botforge.core.roles: BOT-ADMINS ROLE CREATED (guild 1556380699282636850, role 1584068530163294310)
+Grants updated: mods ['kingdom'], games ['aoe2'].
+kingdom: 26 channel(s) provisioned in its folder.
+1 mod(s) provisioned (roles + folder + channels).
+players forum: swept (0 card(s) moved; posts ensured).
+admin surface: channel <#1584068529081290844> ensured, 2 BOT_ADMIN(s) synced.
+machine room: folded the home surface(s) into the mod's home.
