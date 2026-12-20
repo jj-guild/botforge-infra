@@ -1,11 +1,16 @@
 INFO discord.client: logging in using static token
-INFO discord.gateway: Shard ID None has connected to Gateway (Session ID: 638dc9f83fc3b484cc9db9a761db4871).
-=== console install on guild 1556380699282636850 (Kingdoms_testing) ===
+INFO discord.gateway: Shard ID None has connected to Gateway (Session ID: 019c26ee167bf5a8acbe812a1560e073).
+=== console ensure-tree on guild 1556380699282636850 (Kingdoms_testing) ===
 INFO botforge.registration.seam: AOE2 PROFILE SEAM provider_uri=botforge-game-aoe2:50071
-INFO botforge.core.roles: BOT-ADMINS ROLE CREATED (guild 1556380699282636850, role 1584068530163294310)
-Grants updated: mods ['kingdom'], games ['aoe2'].
-kingdom: 26 channel(s) provisioned in its folder.
-1 mod(s) provisioned (roles + folder + channels).
+WARNING discord.http: We are being rate limited. PATCH https://discord.com/api/v10/guilds/1556380699282636850/channels responded with 429. Retrying in 7.78 seconds.
+INFO botforge.views.declared: VIEWS declared by mod kingdom: 87 views
+INFO botforge.views.declared: VIEWS declared from config: 102 views
+INFO botforge.scope_surfaces: scope syncs REPAIR (1556380699282636850): sync games (posts=56)
+INFO botforge.scope_surfaces: scope syncs REPAIR (1556380699282636850): the syncs ran in 314.1s (posts=112)
+INFO botforge.live_activity: players forum seed STOP: no known profiles (guild 1556380699282636850)
+INFO botforge.live_activity: players forum gap-fill STOP: no known profiles (guild 1556380699282636850)
+games/aoe2: 7 channel(s) ensured.
+games/aoe2: 2 pin(s) ensured, 56 catalog post(s) synced.
 players forum: swept (0 card(s) moved; posts ensured).
 admin surface: channel <#1584068529081290844> ensured, 2 BOT_ADMIN(s) synced.
-machine room: folded the home surface(s) into the mod's home.
+machine room: folded the home (retired 1584068538505891882) surface(s) into the mod's home.
