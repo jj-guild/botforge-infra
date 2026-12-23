@@ -1,20 +1,20 @@
 # Desired state of botforge-bot on the drasah environment (ADR-0018).
 # Written by the deploy pipelines only (kingdoms-deployer GitHub App);
 # a push to this branch deploys this exact image.
-image: ghcr.io/jj-guild/botforge-services:pr-512-20261223040124-2b51ff9
-version_label: pr-512-20261223040124-2b51ff9
-deploy_url: https://github.com/jj-guild/botforge-services/pull/512#issuecomment-7978671629
+image: ghcr.io/jj-guild/botforge-services:pr-512-20261223075637-55b2d14
+version_label: pr-512-20261223075637-55b2d14
+deploy_url: https://github.com/jj-guild/botforge-services/pull/512#issuecomment-7984592106
 deploy_kind: pr
 deploy_ref: 512
-deploy_tree_url: https://github.com/jj-guild/botforge-services/tree/2b51ff9e3ea5c4ae645199c869f73b602804dea3
-deploy_ts: 1797998538
-deploy_commit_ts: 1797998410
-deploy_commit: 2b51ff9e3ea5c4ae645199c869f73b602804dea3
-deploy_ci_run_id: 51242816408
-deploy_ci_run_number: 3173
-deploy_ci_run_ts: 1797998419
+deploy_tree_url: https://github.com/jj-guild/botforge-services/tree/55b2d146dde94934f350414f8b2d04fb1dc9f453
+deploy_ts: 1798012651
+deploy_commit_ts: 1798012539
+deploy_commit: 55b2d146dde94934f350414f8b2d04fb1dc9f453
+deploy_ci_run_id: 51280921133
+deploy_ci_run_number: 3175
+deploy_ci_run_ts: 1798012555
 deployed_by: Drasahaoe (/deploy)
-deployed_at: "2026-12-23T04:02:18Z"
+deployed_at: "2026-12-23T07:57:31Z"
 source: 
 deploy_branch: exploration-port
 deploy_pr_title: exploration-v1: the 🧭 boat — the surface of the Exploration (Drasah 23/12)
