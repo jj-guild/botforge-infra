@@ -1,20 +1,20 @@
 # Desired state of botforge-bot on the drasah environment (ADR-0018).
 # Written by the deploy pipelines only (kingdoms-deployer GitHub App);
 # a push to this branch deploys this exact image.
-image: ghcr.io/jj-guild/botforge-services:pr-512-20261223025127-a846fbd
-version_label: pr-512-20261223025127-a846fbd
-deploy_url: https://github.com/jj-guild/botforge-services/pull/512#issuecomment-7976986287
+image: ghcr.io/jj-guild/botforge-services:pr-512-20261223030505-a846fbd
+version_label: pr-512-20261223030505-a846fbd
+deploy_url: https://github.com/jj-guild/botforge-services/pull/512#issuecomment-7977318066
 deploy_kind: pr
 deploy_ref: 512
 deploy_tree_url: https://github.com/jj-guild/botforge-services/tree/a846fbd44a5938b466f454a2667b1cc821c7fb38
-deploy_ts: 1797994349
+deploy_ts: 1797995162
 deploy_commit_ts: 1797994222
 deploy_commit: a846fbd44a5938b466f454a2667b1cc821c7fb38
-deploy_ci_run_id: 51231945183
-deploy_ci_run_number: 3165
-deploy_ci_run_ts: 1797994247
+deploy_ci_run_id: 51234093004
+deploy_ci_run_number: 3166
+deploy_ci_run_ts: 1797995066
 deployed_by: Drasahaoe (/deploy)
-deployed_at: "2026-12-23T02:52:29Z"
+deployed_at: "2026-12-23T03:06:02Z"
 source: 
 deploy_branch: exploration-port
 deploy_pr_title: exploration-v1: the 🧭 boat — the surface of the Exploration (Drasah 23/12)
