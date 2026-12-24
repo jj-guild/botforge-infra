@@ -1,20 +1,20 @@
 # Desired state of botforge-bot on the drasah environment (ADR-0018).
 # Written by the deploy pipelines only (kingdoms-deployer GitHub App);
 # a push to this branch deploys this exact image.
-image: ghcr.io/jj-guild/botforge-services:pr-514-20261224042827-e721e92
-version_label: pr-514-20261224042827-e721e92
-deploy_url: https://github.com/jj-guild/botforge-services/pull/514#issuecomment-8020469804
+image: ghcr.io/jj-guild/botforge-services:pr-515-20261224055815-dac2d19
+version_label: pr-515-20261224055815-dac2d19
+deploy_url: https://github.com/jj-guild/botforge-services/pull/515#issuecomment-8022738114
 deploy_kind: pr
-deploy_ref: 514
-deploy_tree_url: https://github.com/jj-guild/botforge-services/tree/e721e92eddfbf73c0da05f261beff5782ef20845
-deploy_ts: 1798086560
-deploy_commit_ts: 1798086096
-deploy_commit: e721e92eddfbf73c0da05f261beff5782ef20845
-deploy_ci_run_id: 51509164800
-deploy_ci_run_number: 3209
-deploy_ci_run_ts: 1798086439
+deploy_ref: 515
+deploy_tree_url: https://github.com/jj-guild/botforge-services/tree/dac2d1929b5420d9fefb092a6f567b29e56a6087
+deploy_ts: 1798091958
+deploy_commit_ts: 1798091805
+deploy_commit: dac2d1929b5420d9fefb092a6f567b29e56a6087
+deploy_ci_run_id: 51522105989
+deploy_ci_run_number: 3211
+deploy_ci_run_ts: 1798091824
 deployed_by: Drasahaoe (/deploy)
-deployed_at: "2026-12-24T04:29:20Z"
+deployed_at: "2026-12-24T05:59:18Z"
 source: 
-deploy_branch: fix/eventservice-helper
-deploy_pr_title: fix: EventService récupère ses méthodes — ffa_reward_tier déplacé au niveau module
+deploy_branch: fix/comptoir-sans-mercenaire
+deploy_pr_title: fix: le bouton mercenaire ne doit pas exister dans le comptoir
