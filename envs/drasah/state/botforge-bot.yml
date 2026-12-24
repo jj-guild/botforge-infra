@@ -1,20 +1,20 @@
 # Desired state of botforge-bot on the drasah environment (ADR-0018).
 # Written by the deploy pipelines only (kingdoms-deployer GitHub App);
 # a push to this branch deploys this exact image.
-image: ghcr.io/jj-guild/botforge-services:pr-514-20261224042237-e721e92
-version_label: pr-514-20261224042237-e721e92
-deploy_url: https://github.com/jj-guild/botforge-services/pull/514#issuecomment-8020342124
+image: ghcr.io/jj-guild/botforge-services:pr-514-20261224042827-e721e92
+version_label: pr-514-20261224042827-e721e92
+deploy_url: https://github.com/jj-guild/botforge-services/pull/514#issuecomment-8020469804
 deploy_kind: pr
 deploy_ref: 514
 deploy_tree_url: https://github.com/jj-guild/botforge-services/tree/e721e92eddfbf73c0da05f261beff5782ef20845
-deploy_ts: 1798086214
+deploy_ts: 1798086560
 deploy_commit_ts: 1798086096
 deploy_commit: e721e92eddfbf73c0da05f261beff5782ef20845
-deploy_ci_run_id: 51508392791
-deploy_ci_run_number: 3208
-deploy_ci_run_ts: 1798086116
+deploy_ci_run_id: 51509164800
+deploy_ci_run_number: 3209
+deploy_ci_run_ts: 1798086439
 deployed_by: Drasahaoe (/deploy)
-deployed_at: "2026-12-24T04:23:34Z"
+deployed_at: "2026-12-24T04:29:20Z"
 source: 
 deploy_branch: fix/eventservice-helper
 deploy_pr_title: fix: EventService récupère ses méthodes — ffa_reward_tier déplacé au niveau module
