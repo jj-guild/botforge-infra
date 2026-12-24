@@ -1,20 +1,20 @@
 # Desired state of botforge-bot on the drasah environment (ADR-0018).
 # Written by the deploy pipelines only (kingdoms-deployer GitHub App);
 # a push to this branch deploys this exact image.
-image: ghcr.io/jj-guild/botforge-services:pr-512-20261223090153-0ab9987
-version_label: pr-512-20261223090153-0ab9987
-deploy_url: https://github.com/jj-guild/botforge-services/pull/512#issuecomment-7986447899
+image: ghcr.io/jj-guild/botforge-services:pr-514-20261224042237-e721e92
+version_label: pr-514-20261224042237-e721e92
+deploy_url: https://github.com/jj-guild/botforge-services/pull/514#issuecomment-8020342124
 deploy_kind: pr
-deploy_ref: 512
-deploy_tree_url: https://github.com/jj-guild/botforge-services/tree/0ab99873b6adca67e0fac02d4750bc4c81118ffe
-deploy_ts: 1798016575
-deploy_commit_ts: 1798016428
-deploy_commit: 0ab99873b6adca67e0fac02d4750bc4c81118ffe
-deploy_ci_run_id: 51292771321
-deploy_ci_run_number: 3182
-deploy_ci_run_ts: 1798016457
+deploy_ref: 514
+deploy_tree_url: https://github.com/jj-guild/botforge-services/tree/e721e92eddfbf73c0da05f261beff5782ef20845
+deploy_ts: 1798086214
+deploy_commit_ts: 1798086096
+deploy_commit: e721e92eddfbf73c0da05f261beff5782ef20845
+deploy_ci_run_id: 51508392791
+deploy_ci_run_number: 3208
+deploy_ci_run_ts: 1798086116
 deployed_by: Drasahaoe (/deploy)
-deployed_at: "2026-12-23T09:02:55Z"
+deployed_at: "2026-12-24T04:23:34Z"
 source: 
-deploy_branch: exploration-port
-deploy_pr_title: exploration-v1: the 🧭 boat — the surface of the Exploration (Drasah 23/12)
+deploy_branch: fix/eventservice-helper
+deploy_pr_title: fix: EventService récupère ses méthodes — ffa_reward_tier déplacé au niveau module
