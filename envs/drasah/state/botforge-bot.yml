@@ -1,20 +1,20 @@
 # Desired state of botforge-bot on the drasah environment (ADR-0018).
 # Written by the deploy pipelines only (kingdoms-deployer GitHub App);
 # a push to this branch deploys this exact image.
-image: ghcr.io/jj-guild/botforge-services:pr-520-20261226042751-4728eef
-version_label: pr-520-20261226042751-4728eef
-deploy_url: https://github.com/jj-guild/botforge-services/pull/520#issuecomment-8084512562
+image: ghcr.io/jj-guild/botforge-services:pr-521-20261226044515-1986934
+version_label: pr-521-20261226044515-1986934
+deploy_url: https://github.com/jj-guild/botforge-services/pull/521#issuecomment-8084806410
 deploy_kind: pr
-deploy_ref: 520
-deploy_tree_url: https://github.com/jj-guild/botforge-services/tree/4728eefbc70d621a11a3c4866a87a836fa84684d
-deploy_ts: 1798259330
-deploy_commit_ts: 1798259208
-deploy_commit: 4728eefbc70d621a11a3c4866a87a836fa84684d
-deploy_ci_run_id: 51896634905
-deploy_ci_run_number: 3243
-deploy_ci_run_ts: 1798259226
+deploy_ref: 521
+deploy_tree_url: https://github.com/jj-guild/botforge-services/tree/19869342a2b1486166055cca391fdbbfdabad043
+deploy_ts: 1798260361
+deploy_commit_ts: 1798260239
+deploy_commit: 19869342a2b1486166055cca391fdbbfdabad043
+deploy_ci_run_id: 51898436304
+deploy_ci_run_number: 3245
+deploy_ci_run_ts: 1798260259
 deployed_by: Drasahaoe (/deploy)
-deployed_at: "2026-12-26T04:28:50Z"
+deployed_at: "2026-12-26T04:46:01Z"
 source: 
-deploy_branch: feat/civ-magyars
-deploy_pr_title: feat: Hongrois → Magyars (nom affiché, clé inchangée)
+deploy_branch: feat/voliere-pedagogie
+deploy_pr_title: feat: la volière explique comment on obtient les oiseaux
