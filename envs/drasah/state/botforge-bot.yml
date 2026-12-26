@@ -1,20 +1,20 @@
 # Desired state of botforge-bot on the drasah environment (ADR-0018).
 # Written by the deploy pipelines only (kingdoms-deployer GitHub App);
 # a push to this branch deploys this exact image.
-image: ghcr.io/jj-guild/botforge-services:pr-522-20261226045941-875fd3d
-version_label: pr-522-20261226045941-875fd3d
-deploy_url: https://github.com/jj-guild/botforge-services/pull/522#issuecomment-8085049007
+image: ghcr.io/jj-guild/botforge-services:pr-523-20261226065307-23b3b62
+version_label: pr-523-20261226065307-23b3b62
+deploy_url: https://github.com/jj-guild/botforge-services/pull/523#issuecomment-8087003353
 deploy_kind: pr
-deploy_ref: 522
-deploy_tree_url: https://github.com/jj-guild/botforge-services/tree/875fd3d617888aaff25412e4aa6d7ac97acdc00b
-deploy_ts: 1798261230
-deploy_commit_ts: 1798261119
-deploy_commit: 875fd3d617888aaff25412e4aa6d7ac97acdc00b
-deploy_ci_run_id: 51899911629
-deploy_ci_run_number: 3247
-deploy_ci_run_ts: 1798261137
+deploy_ref: 523
+deploy_tree_url: https://github.com/jj-guild/botforge-services/tree/23b3b6224c44aa85bb0d8848a18e699f6ed2deaf
+deploy_ts: 1798268056
+deploy_commit_ts: 1798267615
+deploy_commit: 23b3b6224c44aa85bb0d8848a18e699f6ed2deaf
+deploy_ci_run_id: 51911785104
+deploy_ci_run_number: 3250
+deploy_ci_run_ts: 1798267938
 deployed_by: Drasahaoe (/deploy)
-deployed_at: "2026-12-26T05:00:30Z"
+deployed_at: "2026-12-26T06:54:16Z"
 source: 
-deploy_branch: feat/cadastre-legende
-deploy_pr_title: feat: la légende des symboles du cadastre
+deploy_branch: vibe/kingdom-territory-detail-v1
+deploy_pr_title: feat(kingdom): add the territory detail button
