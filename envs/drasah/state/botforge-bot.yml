@@ -1,20 +1,20 @@
 # Desired state of botforge-bot on the drasah environment (ADR-0018).
 # Written by the deploy pipelines only (kingdoms-deployer GitHub App);
 # a push to this branch deploys this exact image.
-image: ghcr.io/jj-guild/botforge-services:pr-518-20261226034156-1627414
-version_label: pr-518-20261226034156-1627414
-deploy_url: https://github.com/jj-guild/botforge-services/pull/518#issuecomment-8083719213
+image: ghcr.io/jj-guild/botforge-services:pr-519-20261226035735-e02c2b1
+version_label: pr-519-20261226035735-e02c2b1
+deploy_url: https://github.com/jj-guild/botforge-services/pull/519#issuecomment-8083983486
 deploy_kind: pr
-deploy_ref: 518
-deploy_tree_url: https://github.com/jj-guild/botforge-services/tree/16274146a8255d7648e3b908cbd511c0dbbc2957
-deploy_ts: 1798256565
-deploy_commit_ts: 1798256436
-deploy_commit: 16274146a8255d7648e3b908cbd511c0dbbc2957
-deploy_ci_run_id: 51891797915
-deploy_ci_run_number: 3239
-deploy_ci_run_ts: 1798256455
+deploy_ref: 519
+deploy_tree_url: https://github.com/jj-guild/botforge-services/tree/e02c2b1e4c61707275c78c9fe6a4795e1ff38ff8
+deploy_ts: 1798257510
+deploy_commit_ts: 1798257377
+deploy_commit: e02c2b1e4c61707275c78c9fe6a4795e1ff38ff8
+deploy_ci_run_id: 51893418214
+deploy_ci_run_number: 3241
+deploy_ci_run_ts: 1798257397
 deployed_by: Drasahaoe (/deploy)
-deployed_at: "2026-12-26T03:42:45Z"
+deployed_at: "2026-12-26T03:58:30Z"
 source: 
-deploy_branch: fix/navigation-pilote
-deploy_pr_title: feat: pilote de la règle de navigation — une fenêtre, éditée sur place, avec ← Retour
+deploy_branch: feat/territoires-bonus-cadastre
+deploy_pr_title: feat: les bonus du cadastre visibles dans la fiche territoires + note de cycle
