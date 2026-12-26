@@ -1,20 +1,20 @@
 # Desired state of botforge-bot on the drasah environment (ADR-0018).
 # Written by the deploy pipelines only (kingdoms-deployer GitHub App);
 # a push to this branch deploys this exact image.
-image: ghcr.io/jj-guild/botforge-services:pr-517-20261226032011-257bc1d
-version_label: pr-517-20261226032011-257bc1d
-deploy_url: https://github.com/jj-guild/botforge-services/pull/517#issuecomment-8083356091
+image: ghcr.io/jj-guild/botforge-services:pr-518-20261226034156-1627414
+version_label: pr-518-20261226034156-1627414
+deploy_url: https://github.com/jj-guild/botforge-services/pull/518#issuecomment-8083719213
 deploy_kind: pr
-deploy_ref: 517
-deploy_tree_url: https://github.com/jj-guild/botforge-services/tree/257bc1de386418a7a339fb104aa3a9d408fc117b
-deploy_ts: 1798255264
-deploy_commit_ts: 1798255140
-deploy_commit: 257bc1de386418a7a339fb104aa3a9d408fc117b
-deploy_ci_run_id: 51889478563
-deploy_ci_run_number: 3237
-deploy_ci_run_ts: 1798255157
+deploy_ref: 518
+deploy_tree_url: https://github.com/jj-guild/botforge-services/tree/16274146a8255d7648e3b908cbd511c0dbbc2957
+deploy_ts: 1798256565
+deploy_commit_ts: 1798256436
+deploy_commit: 16274146a8255d7648e3b908cbd511c0dbbc2957
+deploy_ci_run_id: 51891797915
+deploy_ci_run_number: 3239
+deploy_ci_run_ts: 1798256455
 deployed_by: Drasahaoe (/deploy)
-deployed_at: "2026-12-26T03:21:04Z"
+deployed_at: "2026-12-26T03:42:45Z"
 source: 
-deploy_branch: fix/objectif-tableau
-deploy_pr_title: feat: les objectifs comme le draft — tableau des choix visible et modifiable
+deploy_branch: fix/navigation-pilote
+deploy_pr_title: feat: pilote de la règle de navigation — une fenêtre, éditée sur place, avec ← Retour
