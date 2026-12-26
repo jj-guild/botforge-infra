@@ -1,10 +1,6 @@
 INFO discord.client: logging in using static token
-INFO discord.gateway: Shard ID None has connected to Gateway (Session ID: 8d01ec83dd6db77f145dab4b07203666).
-=== console install on guild 1556380699282636850 (Kingdoms_testing) ===
-INFO botforge.registration.seam: AOE2 PROFILE SEAM provider_uri=botforge-game-aoe2:50071
-Grants updated: mods ['kingdom'], games ['aoe2'].
-kingdom: 29 channel(s) provisioned in its folder.
-1 mod(s) provisioned (roles + folder + channels).
-players forum: swept (0 card(s) moved; posts ensured).
-admin surface: channel <#1584090296587911218> ensured, 2 BOT_ADMIN(s) synced.
-machine room: the service channels already sit in the mod's home.
+INFO discord.gateway: Shard ID None has connected to Gateway (Session ID: 4cdcd12eef010c1c19bd53e126c1e649).
+=== console nuke on guild 1556380699282636850 (Kingdoms_testing) ===
+WARNING botforge.discord.console: CONSOLE nuke role skipped (above the bot): admin
+nuke done: 45 channel(s), 9 role(s) deleted
+language reset to fr.
