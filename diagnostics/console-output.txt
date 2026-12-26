@@ -1,6 +1,25 @@
 INFO discord.client: logging in using static token
-INFO discord.gateway: Shard ID None has connected to Gateway (Session ID: 4cdcd12eef010c1c19bd53e126c1e649).
-=== console nuke on guild 1556380699282636850 (Kingdoms_testing) ===
-WARNING botforge.discord.console: CONSOLE nuke role skipped (above the bot): admin
-nuke done: 45 channel(s), 9 role(s) deleted
-language reset to fr.
+INFO discord.gateway: Shard ID None has connected to Gateway (Session ID: 25f9a0188351f9739ecb8d928824b1bf).
+=== console reset-data on guild 1556380699282636850 (Kingdoms_testing) ===
+reset-data channel_access_policies: 0 document(s)
+reset-data channels: 1 document(s)
+reset-data guild_access: 1 document(s)
+reset-data guild_settings: 1 document(s)
+reset-data kingdom:kingdoms_attacks: 0 document(s)
+reset-data kingdom:kingdoms_decisions: 2 document(s)
+reset-data kingdom:kingdoms_ffa: 0 document(s)
+reset-data kingdom:kingdoms_kingdoms: 0 document(s)
+reset-data kingdom:kingdoms_lords: 0 document(s)
+reset-data kingdom:kingdoms_realms: 3 document(s)
+reset-data kingdom:kingdoms_season_archives: 12 document(s)
+reset-data kingdom:kingdoms_seasons: 0 document(s)
+reset-data kingdom:kingdoms_showmatch: 0 document(s)
+reset-data kingdom:kingdoms_technologies: 0 document(s)
+reset-data kingdom:kingdoms_territories: 0 document(s)
+reset-data platform_messages: 19 document(s)
+reset-data redis:mod:kingdom: 2 document(s)
+reset-data registrations: 0 document(s)
+reset-data role_mappings: 0 document(s)
+reset-data seasons: 0 document(s)
+reset-data staff: 0 document(s)
+reset-data workflow_states: 0 document(s)
