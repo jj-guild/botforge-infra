@@ -1,20 +1,20 @@
 # Desired state of botforge-bot on the drasah environment (ADR-0018).
 # Written by the deploy pipelines only (kingdoms-deployer GitHub App);
 # a push to this branch deploys this exact image.
-image: ghcr.io/jj-guild/botforge-services:pr-527-20261226103554-db9bb74
-version_label: pr-527-20261226103554-db9bb74
-deploy_url: https://github.com/jj-guild/botforge-services/pull/527#issuecomment-8090916480
+image: ghcr.io/jj-guild/botforge-services:pr-528-20261226134614-f2ae363
+version_label: pr-528-20261226134614-f2ae363
+deploy_url: https://github.com/jj-guild/botforge-services/pull/528#issuecomment-8094507405
 deploy_kind: pr
-deploy_ref: 527
-deploy_tree_url: https://github.com/jj-guild/botforge-services/tree/db9bb7466dddfccc19ba8c71a03082652071b76c
-deploy_ts: 1798281423
-deploy_commit_ts: 1798280984
-deploy_commit: db9bb7466dddfccc19ba8c71a03082652071b76c
-deploy_ci_run_id: 51935478742
-deploy_ci_run_number: 3268
-deploy_ci_run_ts: 1798281317
+deploy_ref: 528
+deploy_tree_url: https://github.com/jj-guild/botforge-services/tree/f2ae363cb1795b41bcd9d78810f1797ce0f2e04a
+deploy_ts: 1798292827
+deploy_commit_ts: 1798292396
+deploy_commit: f2ae363cb1795b41bcd9d78810f1797ce0f2e04a
+deploy_ci_run_id: 51956345670
+deploy_ci_run_number: 3282
+deploy_ci_run_ts: 1798292731
 deployed_by: Drasahaoe (/deploy)
-deployed_at: "2026-12-26T10:37:03Z"
+deployed_at: "2026-12-26T13:47:07Z"
 source: 
-deploy_branch: vibe/kingdom-lieux-edit-fix-v1
-deploy_pr_title: fix(kingdom): repair ephemeral lieu navigation
+deploy_branch: vibe/kingdom-navigation-pilot-v1
+deploy_pr_title: feat(kingdom): add objective choices and parent navigation
