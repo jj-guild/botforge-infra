@@ -1,20 +1,20 @@
 # Desired state of botforge-bot on the drasah environment (ADR-0018).
 # Written by the deploy pipelines only (kingdoms-deployer GitHub App);
 # a push to this branch deploys this exact image.
-image: ghcr.io/jj-guild/botforge-services:pr-519-20261226035735-e02c2b1
-version_label: pr-519-20261226035735-e02c2b1
-deploy_url: https://github.com/jj-guild/botforge-services/pull/519#issuecomment-8083983486
+image: ghcr.io/jj-guild/botforge-services:pr-520-20261226042751-4728eef
+version_label: pr-520-20261226042751-4728eef
+deploy_url: https://github.com/jj-guild/botforge-services/pull/520#issuecomment-8084512562
 deploy_kind: pr
-deploy_ref: 519
-deploy_tree_url: https://github.com/jj-guild/botforge-services/tree/e02c2b1e4c61707275c78c9fe6a4795e1ff38ff8
-deploy_ts: 1798257510
-deploy_commit_ts: 1798257377
-deploy_commit: e02c2b1e4c61707275c78c9fe6a4795e1ff38ff8
-deploy_ci_run_id: 51893418214
-deploy_ci_run_number: 3241
-deploy_ci_run_ts: 1798257397
+deploy_ref: 520
+deploy_tree_url: https://github.com/jj-guild/botforge-services/tree/4728eefbc70d621a11a3c4866a87a836fa84684d
+deploy_ts: 1798259330
+deploy_commit_ts: 1798259208
+deploy_commit: 4728eefbc70d621a11a3c4866a87a836fa84684d
+deploy_ci_run_id: 51896634905
+deploy_ci_run_number: 3243
+deploy_ci_run_ts: 1798259226
 deployed_by: Drasahaoe (/deploy)
-deployed_at: "2026-12-26T03:58:30Z"
+deployed_at: "2026-12-26T04:28:50Z"
 source: 
-deploy_branch: feat/territoires-bonus-cadastre
-deploy_pr_title: feat: les bonus du cadastre visibles dans la fiche territoires + note de cycle
+deploy_branch: feat/civ-magyars
+deploy_pr_title: feat: Hongrois → Magyars (nom affiché, clé inchangée)
