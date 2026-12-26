@@ -1,20 +1,20 @@
 # Desired state of botforge-bot on the drasah environment (ADR-0018).
 # Written by the deploy pipelines only (kingdoms-deployer GitHub App);
 # a push to this branch deploys this exact image.
-image: ghcr.io/jj-guild/botforge-services:pr-524-20261226073715-c3418ab
-version_label: pr-524-20261226073715-c3418ab
-deploy_url: https://github.com/jj-guild/botforge-services/pull/524#issuecomment-8087760888
+image: ghcr.io/jj-guild/botforge-services:pr-525-20261226081632-3fbb7cc
+version_label: pr-525-20261226081632-3fbb7cc
+deploy_url: https://github.com/jj-guild/botforge-services/pull/525#issuecomment-8088453422
 deploy_kind: pr
-deploy_ref: 524
-deploy_tree_url: https://github.com/jj-guild/botforge-services/tree/c3418ab2206d039f993df2650f9b420d273ddce4
-deploy_ts: 1798270692
-deploy_commit_ts: 1798270227
-deploy_commit: c3418ab2206d039f993df2650f9b420d273ddce4
-deploy_ci_run_id: 51916416806
-deploy_ci_run_number: 3258
-deploy_ci_run_ts: 1798270587
+deploy_ref: 525
+deploy_tree_url: https://github.com/jj-guild/botforge-services/tree/3fbb7cc10ced395e57642ce7287327ef56ad67c5
+deploy_ts: 1798273040
+deploy_commit_ts: 1798272629
+deploy_commit: 3fbb7cc10ced395e57642ce7287327ef56ad67c5
+deploy_ci_run_id: 51920506894
+deploy_ci_run_number: 3262
+deploy_ci_run_ts: 1798272950
 deployed_by: Drasahaoe (/deploy)
-deployed_at: "2026-12-26T07:38:12Z"
+deployed_at: "2026-12-26T08:17:20Z"
 source: 
-deploy_branch: vibe/kingdom-territory-showcase-v2
-deploy_pr_title: feat(kingdom): slim the player territory showcase
+deploy_branch: vibe/kingdom-territory-finish-v3
+deploy_pr_title: feat(kingdom): finish the territory sheet lifecycle
