@@ -1,20 +1,20 @@
 # Desired state of botforge-bot on the drasah environment (ADR-0018).
 # Written by the deploy pipelines only (kingdoms-deployer GitHub App);
 # a push to this branch deploys this exact image.
-image: ghcr.io/jj-guild/botforge-services:pr-515-20261224055815-dac2d19
-version_label: pr-515-20261224055815-dac2d19
-deploy_url: https://github.com/jj-guild/botforge-services/pull/515#issuecomment-8022738114
+image: ghcr.io/jj-guild/botforge-services:pr-516-20261226020959-8ed25b9
+version_label: pr-516-20261226020959-8ed25b9
+deploy_url: https://github.com/jj-guild/botforge-services/pull/516#issuecomment-8082115304
 deploy_kind: pr
-deploy_ref: 515
-deploy_tree_url: https://github.com/jj-guild/botforge-services/tree/dac2d1929b5420d9fefb092a6f567b29e56a6087
-deploy_ts: 1798091958
-deploy_commit_ts: 1798091805
-deploy_commit: dac2d1929b5420d9fefb092a6f567b29e56a6087
-deploy_ci_run_id: 51522105989
-deploy_ci_run_number: 3211
-deploy_ci_run_ts: 1798091824
+deploy_ref: 516
+deploy_tree_url: https://github.com/jj-guild/botforge-services/tree/8ed25b9b9126b2bb2b2886146ca4c64e38cb3d2f
+deploy_ts: 1798251052
+deploy_commit_ts: 1798250920
+deploy_commit: 8ed25b9b9126b2bb2b2886146ca4c64e38cb3d2f
+deploy_ci_run_id: 51881920379
+deploy_ci_run_number: 3234
+deploy_ci_run_ts: 1798250941
 deployed_by: Drasahaoe (/deploy)
-deployed_at: "2026-12-24T05:59:18Z"
+deployed_at: "2026-12-26T02:10:52Z"
 source: 
-deploy_branch: fix/comptoir-sans-mercenaire
-deploy_pr_title: fix: le bouton mercenaire ne doit pas exister dans le comptoir
+deploy_branch: fix/beta-cartes-purge
+deploy_pr_title: fix beta: les cartes s'ouvrent + la purge de fin de saison ne plante plus
