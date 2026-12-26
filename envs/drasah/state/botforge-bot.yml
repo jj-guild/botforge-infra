@@ -1,20 +1,20 @@
 # Desired state of botforge-bot on the drasah environment (ADR-0018).
 # Written by the deploy pipelines only (kingdoms-deployer GitHub App);
 # a push to this branch deploys this exact image.
-image: ghcr.io/jj-guild/botforge-services:pr-516-20261226020959-8ed25b9
-version_label: pr-516-20261226020959-8ed25b9
-deploy_url: https://github.com/jj-guild/botforge-services/pull/516#issuecomment-8082115304
+image: ghcr.io/jj-guild/botforge-services:pr-517-20261226032011-257bc1d
+version_label: pr-517-20261226032011-257bc1d
+deploy_url: https://github.com/jj-guild/botforge-services/pull/517#issuecomment-8083356091
 deploy_kind: pr
-deploy_ref: 516
-deploy_tree_url: https://github.com/jj-guild/botforge-services/tree/8ed25b9b9126b2bb2b2886146ca4c64e38cb3d2f
-deploy_ts: 1798251052
-deploy_commit_ts: 1798250920
-deploy_commit: 8ed25b9b9126b2bb2b2886146ca4c64e38cb3d2f
-deploy_ci_run_id: 51881920379
-deploy_ci_run_number: 3234
-deploy_ci_run_ts: 1798250941
+deploy_ref: 517
+deploy_tree_url: https://github.com/jj-guild/botforge-services/tree/257bc1de386418a7a339fb104aa3a9d408fc117b
+deploy_ts: 1798255264
+deploy_commit_ts: 1798255140
+deploy_commit: 257bc1de386418a7a339fb104aa3a9d408fc117b
+deploy_ci_run_id: 51889478563
+deploy_ci_run_number: 3237
+deploy_ci_run_ts: 1798255157
 deployed_by: Drasahaoe (/deploy)
-deployed_at: "2026-12-26T02:10:52Z"
+deployed_at: "2026-12-26T03:21:04Z"
 source: 
-deploy_branch: fix/beta-cartes-purge
-deploy_pr_title: fix beta: les cartes s'ouvrent + la purge de fin de saison ne plante plus
+deploy_branch: fix/objectif-tableau
+deploy_pr_title: feat: les objectifs comme le draft — tableau des choix visible et modifiable
