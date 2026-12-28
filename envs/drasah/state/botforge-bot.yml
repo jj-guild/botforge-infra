@@ -1,20 +1,20 @@
 # Desired state of botforge-bot on the drasah environment (ADR-0018).
 # Written by the deploy pipelines only (kingdoms-deployer GitHub App);
 # a push to this branch deploys this exact image.
-image: ghcr.io/jj-guild/botforge-services:pr-532-20261228015104-88ba960
-version_label: pr-532-20261228015104-88ba960
-deploy_url: https://github.com/jj-guild/botforge-services/pull/532#issuecomment-8135982568
+image: ghcr.io/jj-guild/botforge-services:pr-534-20261228052138-7fa67c3
+version_label: pr-534-20261228052138-7fa67c3
+deploy_url: https://github.com/jj-guild/botforge-services/pull/534#issuecomment-8140126403
 deploy_kind: pr
-deploy_ref: 532
-deploy_tree_url: https://github.com/jj-guild/botforge-services/tree/88ba960f23425d8d0b63b0b74f0a0bac7f64f94a
-deploy_ts: 1798422712
-deploy_commit_ts: 1798422565
-deploy_commit: 88ba960f23425d8d0b63b0b74f0a0bac7f64f94a
-deploy_ci_run_id: 52205064414
-deploy_ci_run_number: 3306
-deploy_ci_run_ts: 1798422623
+deploy_ref: 534
+deploy_tree_url: https://github.com/jj-guild/botforge-services/tree/7fa67c32b6b344a6186727c05dc2915f61e6e26f
+deploy_ts: 1798435371
+deploy_commit_ts: 1798435091
+deploy_commit: 7fa67c32b6b344a6186727c05dc2915f61e6e26f
+deploy_ci_run_id: 52230812702
+deploy_ci_run_number: 3315
+deploy_ci_run_ts: 1798435248
 deployed_by: Drasahaoe (/deploy)
-deployed_at: "2026-12-28T01:51:52Z"
+deployed_at: "2026-12-28T05:22:51Z"
 source: 
-deploy_branch: vibe/kingdom-access-reset-season-close-v1
-deploy_pr_title: feat(kingdom): clean temporary accesses before season wipe
+deploy_branch: vibe/kingdom-card-activation-pilot-v1
+deploy_pr_title: Pasatho Patch v1: card activation confirmation pilot
